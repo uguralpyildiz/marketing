@@ -7,8 +7,8 @@
    ============================================================ */
 window.STARSTRUCK = {
   instagram: {
-    handle: "@starstruckslab",
-    url: "https://www.instagram.com/starstruckslab/"
+    handle: "@starstruck.lab",
+    url: "https://www.instagram.com/starstruck.lab/"
   },
 
   /* Shown in the contact section and footer once filled in. */
