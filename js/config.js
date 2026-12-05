@@ -1,14 +1,14 @@
 /* ============================================================
-   STARSTRUCK LAB — site settings
+   BRAND & PSYCHE — site settings
    Everything the founder is likely to change lives here.
    Pages read these values on load, so one edit updates every page.
    Leave a value as "" if you do not have it yet: the page then shows
    a marked placeholder (or runs the form in preview mode).
    ============================================================ */
-window.STARSTRUCK = {
+window.BRAND_PSYCHE = window.STARSTRUCK = {
   instagram: {
-    handle: "@starstruck.lab",
-    url: "https://www.instagram.com/starstruck.lab/"
+    handle: "@brandandpsyche",
+    url: "https://www.instagram.com/brandandpsyche/"
   },
 
   /* Shown in the contact section and footer once filled in. */

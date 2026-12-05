@@ -1,5 +1,5 @@
 /* ============================================================
-   STARSTRUCK LAB — home.js
+   BRAND & PSYCHE — home.js
    The opening animation, the perception demo, the process timeline,
    the floating offer and the case-study thumbnails.
    ============================================================ */

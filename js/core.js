@@ -1,5 +1,5 @@
 /* ============================================================
-   STARSTRUCK LAB — core.js (every page)
+   BRAND & PSYCHE — core.js (every page)
    Settings bindings, icons, navigation, text reveal, the living eye,
    accordions, tabs and form handling.
    ============================================================ */
@@ -8,7 +8,7 @@
 
   var d = document;
   var root = d.documentElement;
-  var CFG = window.STARSTRUCK || {};
+  var CFG = window.BRAND_PSYCHE || window.STARSTRUCK || {};
   var motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   var qs = function (sel, ctx) { return (ctx || d).querySelector(sel); };

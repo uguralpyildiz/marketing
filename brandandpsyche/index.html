@@ -1,0 +1,1155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brand &amp; Psyche | Brand psychology and creative strategy studio</title>
+  <meta name="description" content="Brand &amp; Psyche is an independent brand psychology and creative strategy studio. We combine psychology, strategy and creative direction to build brands that attract attention, earn trust and stay in people's minds.">
+  <meta name="theme-color" content="#26221F">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Brand &amp; Psyche">
+  <meta property="og:title" content="Brand &amp; Psyche | Be seen. Be remembered.">
+  <meta property="og:description" content="Brand psychology, strategy and creative direction for brands that want to be remembered.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <script>
+    /* Font preloads are added by script so the pages also open cleanly from disk (file://). */
+    (function (d) {
+      if (location.protocol === 'file:') return;
+      ['manrope-latin-wght-normal'].forEach(function (name) {
+        var link = d.createElement('link');
+        link.rel = 'preload'; link.as = 'font'; link.type = 'font/woff2'; link.crossOrigin = 'anonymous';
+        link.href = 'assets/fonts/' + name + '.woff2';
+        d.head.appendChild(link);
+      });
+    })(document);
+  </script>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/home.css">
+
+  <script>
+    /* Runs before first paint: marks JS as available and decides whether the
+       opening animation plays. It plays every time the home page loads, a refresh
+       included, and never for reduced motion. Add #intro or ?intro to force it.
+
+       A link to a section (index.html#services) goes straight there in two cases:
+       it was followed from another page of this site, or it is the first thing the
+       tab opens. Any other load with a section in the address is a refresh, so the
+       animation plays and the page starts from the top again. */
+    (function (d) {
+      var h = d.documentElement;
+      h.classList.add('js');
+      try {
+        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var entry = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+        var reload = !!entry && entry.type === 'reload';
+        var hash = location.hash.replace('#', '');
+        var force = hash === 'intro' || /[?&]intro\b/.test(location.search);
+        var section = hash !== '' && hash !== 'top' && hash !== 'intro';
+        var seen = false;
+        var inner = false;
+        try { seen = sessionStorage.getItem('ss-home') === '1'; sessionStorage.setItem('ss-home', '1'); } catch (e) {}
+        try {
+          var ref = d.referrer ? new URL(d.referrer) : null;
+          inner = !!ref && ref.origin === location.origin && ref.pathname !== location.pathname;
+        } catch (e) {}
+        var direct = section && !reload && (inner || !seen);
+        if (force || (!reduce && !direct)) {
+          h.classList.add('intro-on');
+          try {
+            history.scrollRestoration = 'manual';
+            if (section) history.replaceState(null, '', location.pathname + location.search);
+          } catch (e) {}
+          setTimeout(function () { if (!h.classList.contains('intro-run')) h.classList.remove('intro-on'); }, 4000);
+        }
+      } catch (e) {}
+    })(document);
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Brand & Psyche",
+    "slogan": "Join the stars",
+    "description": "Independent brand psychology, creative strategy and brand development studio.",
+    "sameAs": ["https://www.instagram.com/brandandpsyche/"]
+  }
+  </script>
+</head>
+
+<body class="page-home">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Shared shapes: the eye outline and the four-point star, traced from the logo. -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <path id="ss-lid" d="M-400.2 0C-312.2-97-189.7-191.4 0-191.4C189.7-191.4 312.2-97 400.2 0C312.2 97 189.7 191.4 0 191.4C-189.7 191.4-312.2 97-400.2 0Z"/>
+      <path id="ss-lid-fine" vector-effect="non-scaling-stroke" d="M-400.2 0C-312.2-97-189.7-191.4 0-191.4C189.7-191.4 312.2-97 400.2 0C312.2 97 189.7 191.4 0 191.4C-189.7 191.4-312.2 97-400.2 0Z"/>
+      <path id="ss-star" d="M0-168.6C0-44.8 60.8 0 186 0C60.8 0 0 44.8 0 168.6C0 44.8-60.8 0-186 0C-60.8 0 0-44.8 0-168.6Z"/>
+    </defs>
+  </svg>
+
+  <!-- ============ Opening animation: the eye opens onto the site ============ -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <svg class="intro__svg" data-intro-svg>
+      <defs>
+        <radialGradient id="intro-field" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1">
+          <stop offset="0" stop-color="#C2664D"/>
+          <stop offset=".38" stop-color="#A04833"/>
+          <stop offset="1" stop-color="#6E2E22"/>
+        </radialGradient>
+      </defs>
+      <path data-intro-veil fill="url(#intro-field)" fill-rule="evenodd"/>
+      <path data-intro-edge class="intro__line"/>
+      <g data-intro-logo>
+        <g data-intro-lids><path class="intro__line" d="M-400.2 0C-312.2-97-189.7-191.4 0-191.4C189.7-191.4 312.2-97 400.2 0C312.2 97 189.7 191.4 0 191.4C-189.7 191.4-312.2 97-400.2 0Z"/></g>
+        <g data-intro-star><path class="intro__star" d="M0-168.6C0-44.8 60.8 0 186 0C60.8 0 0 44.8 0 168.6C0 44.8-60.8 0-186 0C-60.8 0 0-44.8 0-168.6Z"/></g>
+      </g>
+    </svg>
+    <p class="intro__word"><span class="brand__name">Brand <em>&amp;</em> Psyche</span></p>
+  </div>
+
+  <!-- ============ Navigation ============ -->
+  <header class="nav" data-nav>
+    <div class="nav__bar">
+      <a class="brand" href="#top" aria-label="Brand &amp; Psyche, home">
+        <svg class="brand__mark eye" viewBox="-440 -226 880 452" aria-hidden="true"><use href="#ss-lid" class="eye-lid"/><use href="#ss-star" class="eye-star"/></svg>
+        <span class="brand__name">Brand <em>&amp;</em> Psyche</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#top" data-spy="top">Home</a>
+        <a href="#services" data-spy="services">Services</a>
+        <a href="#journal" data-spy="journal">The Journal</a>
+        <a href="#about" data-spy="about">About</a>
+        <a href="#contact" data-spy="contact">Contact</a>
+      </nav>
+      <a class="btn btn--sm nav__cta" href="brand-audit.html">
+        <span><span class="nav__cta-long">Get Your Brand Audit</span><span class="nav__cta-short">Brand Audit</span></span>
+        <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-menu-toggle>
+        <i data-lucide="menu"></i><i data-lucide="x"></i>
+      </button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" data-menu inert>
+    <nav class="menu__links" aria-label="Menu">
+      <a href="#top" style="--i:0">Home</a>
+      <a href="#services" style="--i:1">Services</a>
+      <a href="#journal" style="--i:2">The Journal</a>
+      <a href="#about" style="--i:3">About</a>
+      <a href="#contact" style="--i:4">Contact</a>
+    </nav>
+    <div class="menu__foot">
+      <a class="btn btn--block" href="brand-audit.html">Get Your Brand Audit <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span></a>
+      <a class="menu__meta" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url"><i data-lucide="at-sign" class="icon"></i><span><span data-bind="instagram.handleBare">brandandpsyche</span> on Instagram</span></a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ 01  Hero ============ -->
+    <section class="plate plate--ink hero grain" id="top" aria-labelledby="hero-title">
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="hero__figure" data-hero-figure aria-hidden="true">
+        <svg class="observatory" viewBox="-600 -600 1200 1200" data-observatory>
+          <defs>
+            <radialGradient id="obs-halo">
+              <stop offset="0" stop-color="#F4EADF" stop-opacity=".3"/>
+              <stop offset=".42" stop-color="#F4EADF" stop-opacity=".07"/>
+              <stop offset="1" stop-color="#F4EADF" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="obs-streak" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#F4EADF" stop-opacity="0"/>
+              <stop offset=".5" stop-color="#F4EADF" stop-opacity=".85"/>
+              <stop offset="1" stop-color="#F4EADF" stop-opacity="0"/>
+            </linearGradient>
+            <clipPath id="obs-clip"><use href="#ss-lid"/></clipPath>
+            <path id="obs-orbit-a" d="M-560 0a560 196 0 1 0 1120 0a560 196 0 1 0-1120 0"/>
+            <path id="obs-orbit-b" d="M-520 0a520 150 0 1 1 1040 0a520 150 0 1 1-1040 0"/>
+          </defs>
+
+          <g class="observatory__orbits">
+            <g transform="rotate(-18)">
+              <use href="#obs-orbit-a" class="orbit"/>
+              <circle r="4.5" class="orbit__dot"><animateMotion dur="56s" repeatCount="indefinite"><mpath href="#obs-orbit-a"/></animateMotion></circle>
+            </g>
+            <g transform="rotate(27)">
+              <use href="#obs-orbit-b" class="orbit"/>
+              <g class="orbit__dot"><animateMotion dur="78s" begin="-22s" repeatCount="indefinite"><mpath href="#obs-orbit-b"/></animateMotion><use href="#ss-star" transform="scale(.07)"/></g>
+            </g>
+            <circle r="334" class="orbit orbit--dash"/>
+            <circle r="250" fill="url(#obs-halo)"/>
+          </g>
+
+          <g class="eye eye--fine" data-eye data-gaze-x="54" data-gaze-y="22" data-spin="7" data-star-scale=".86" data-blink>
+            <g data-eye-blink>
+              <use href="#ss-lid-fine" class="eye-lid"/>
+              <g clip-path="url(#obs-clip)">
+                <g data-eye-pupil>
+                  <rect x="-470" y="-1" width="940" height="2" fill="url(#obs-streak)"/>
+                  <g data-eye-star><use href="#ss-star" class="eye-star"/></g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="frame hero__frame">
+        <div class="hero__copy">
+          <h1 class="display hero__title" id="hero-title">
+            <span class="line"><span>Be seen.</span></span>
+            <span class="line"><span>Be <em>remembered.</em></span></span>
+          </h1>
+          <p class="lead hero__lead" data-enter="3">We combine psychology, strategy, and creative direction to build brands that attract attention, earn trust, and stay in people's minds.</p>
+          <div class="hero__actions" data-enter="4">
+            <a class="btn" href="brand-audit.html">Get Your Brand Audit <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span></a>
+            <a class="btn btn--ghost btn--plain" href="#journal">Explore Our Work</a>
+          </div>
+        </div>
+
+        <ul class="hero__base" data-enter="5">
+          <li>
+            <i data-lucide="brain" class="icon"></i>
+            <div><b>Psychology</b><span>What people notice, trust and remember.</span></div>
+          </li>
+          <li>
+            <i data-lucide="compass" class="icon"></i>
+            <div><b>Strategy</b><span>A position that gives attention a direction.</span></div>
+          </li>
+          <li>
+            <i data-lucide="aperture" class="icon"></i>
+            <div><b>Creative direction</b><span>Identity, story and content with one point of view.</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 02  The problem ============ -->
+    <section class="plate plate--ivory problem" id="problem" aria-labelledby="problem-title" data-spy-as="top">
+      <div class="frame frame--section">
+        <div class="problem__grid" data-lab>
+          <div class="problem__intro">
+            <h2 class="h2" id="problem-title" data-reveal>Your brand is speaking <em>before you are.</em></h2>
+            <p class="lead">Before people discover your talent, experience your product, or read your story, they have already started forming an impression.</p>
+            <p class="signals">Your visuals. Your positioning. Your language. Your presence.</p>
+          </div>
+
+          <!-- Demonstration: one fictional serum, staged twice (3D renders in assets/img/demo/).
+               Color swaps the picture, Typography swaps the label on the bottle and the type,
+               Positioning swaps the words, Composition swaps the framing. -->
+          <figure class="lab" data-dock-hide>
+            <div class="specimen" data-specimen role="img" aria-label="Campaign image for exemplar, a fictional skincare brand. The same bottle is shown in two art directions; the four switches change its color, typography, positioning and composition.">
+              <div class="screen" data-screen data-color="b" data-type="b" data-position="b" data-layout="b">
+                <div class="screen__photo">
+                  <img class="shot shot--a" src="assets/img/demo/exemplar-loud.webp"
+                       srcset="assets/img/demo/exemplar-loud-1000.webp 1000w, assets/img/demo/exemplar-loud.webp 1600w"
+                       sizes="(max-width: 980px) min(142vw, 800px), 880px"
+                       width="1600" height="2000" alt="" loading="lazy" decoding="async">
+                  <img class="shot shot--b" src="assets/img/demo/exemplar-calm.webp"
+                       srcset="assets/img/demo/exemplar-calm-1000.webp 1000w, assets/img/demo/exemplar-calm.webp 1600w"
+                       sizes="(max-width: 980px) min(142vw, 800px), 880px"
+                       width="1600" height="2000" alt="" loading="lazy" decoding="async">
+                  <img class="relabel relabel--ab" src="assets/img/demo/label-loud-quiet.webp" width="223" height="465" alt="" loading="lazy" decoding="async">
+                  <img class="relabel relabel--ba" src="assets/img/demo/label-calm-loud.webp" width="223" height="465" alt="" loading="lazy" decoding="async">
+                </div>
+                <div class="screen__copy">
+                  <p class="sp-name">exemplar</p>
+                  <p class="sp-badge"><span data-a>New! 50% off</span><span data-b>For reactive skin</span></p>
+                  <p class="sp-line"><span data-a>Best quality skincare for everyone!</span><span data-b>Calm care for skin that reacts to everything.</span></p>
+                  <p class="sp-claims"><span data-a>Natural • Affordable • Premium • Fast results</span><span data-b>Seven ingredients. Nothing to prove.</span></p>
+                </div>
+              </div>
+              <span class="specimen__scan" aria-hidden="true"></span>
+            </div>
+            <figcaption class="figcap"><b>Figure 1.</b> One fictional serum, staged twice. The formula never changes. Only what the brand says about it does.</figcaption>
+          </figure>
+
+          <div class="lab__controls">
+            <div class="lab__bar">
+              <p class="label" id="lab-hint">Flip one signal at a time</p>
+              <button class="lab__reset" type="button" data-lab-reset><i data-lucide="rotate-ccw"></i>Start over</button>
+            </div>
+            <div class="lab__switches" role="group" aria-labelledby="lab-hint">
+              <button class="switch" type="button" role="switch" aria-checked="true" data-signal="color">
+                <span class="switch__name">Color</span>
+                <span class="switch__read" data-off="reads as loud" data-on="reads as composed">reads as composed</span>
+                <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+              </button>
+              <button class="switch" type="button" role="switch" aria-checked="true" data-signal="type">
+                <span class="switch__name">Typography</span>
+                <span class="switch__read" data-off="reads as generic" data-on="reads as distinctive">reads as distinctive</span>
+                <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+              </button>
+              <button class="switch" type="button" role="switch" aria-checked="true" data-signal="position">
+                <span class="switch__name">Positioning</span>
+                <span class="switch__read" data-off="speaks to everyone" data-on="speaks to someone">speaks to someone</span>
+                <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+              </button>
+              <button class="switch" type="button" role="switch" aria-checked="true" data-signal="layout">
+                <span class="switch__name">Composition</span>
+                <span class="switch__read" data-off="feels crowded" data-on="feels calm">feels calm</span>
+                <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="problem__outro">
+            <p class="problem__turn">Every detail communicates something.</p>
+            <p class="problem__close">Brand &amp; Psyche helps you understand what your brand is communicating, and how to make it communicate something more powerful.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Same formula, two identities ============
+         exemplar is the fictional brand from the demo above. The calm version has its own
+         typeface (Tenor Sans), palette and voice; the loud version has none of its own. -->
+    <section class="plate plate--ivory identity" id="identity" aria-labelledby="identity-title" data-spy-as="top">
+      <div class="frame frame--section">
+        <header class="identity__head">
+          <h2 class="h2" id="identity-title" data-reveal>Same formula. <em>A different feeling.</em></h2>
+          <p class="lead">exemplar is a brand we made up for this page. Both bottles hold the same serum. Everything around it was a decision, and every decision changes how it feels.</p>
+        </header>
+
+        <div class="duo" data-dock-hide>
+          <figure class="duo__side duo__side--a">
+            <img src="assets/img/demo/exemplar-loud-close.webp" width="1200" height="1350" loading="lazy" decoding="async"
+                 alt="Version A: a yellow bottle with a red cap and a crowded blue label, on a bright cobalt set.">
+            <figcaption><b>A</b>The loud version</figcaption>
+          </figure>
+          <figure class="duo__side duo__side--b">
+            <img src="assets/img/demo/exemplar-calm-close.webp" width="1200" height="1350" loading="lazy" decoding="async"
+                 alt="Version B: an ivory bottle with a brass collar and the word exemplar printed small, on a burgundy set.">
+            <figcaption><b>B</b>The calm version</figcaption>
+          </figure>
+        </div>
+
+        <div class="sheet" role="table" aria-label="What changed between the two versions">
+          <div class="visually-hidden" role="row"><span role="columnheader">Decision</span><span role="columnheader">A, the loud version</span><span role="columnheader">B, the calm version</span></div>
+          <div class="sheet__row" role="row">
+            <p class="sheet__key label" role="rowheader">Name</p>
+            <div class="sheet__cell" role="cell"><span class="sheet__mark sheet__mark--a">EXEMPLAR</span></div>
+            <div class="sheet__cell" role="cell"><span class="sheet__mark sheet__mark--b">exemplar</span></div>
+          </div>
+          <div class="sheet__row" role="row">
+            <p class="sheet__key label" role="rowheader">Typeface</p>
+            <div class="sheet__cell sheet__cell--split" role="cell"><span class="sheet__aa sheet__aa--a" aria-hidden="true">Aa</span><span class="sheet__note"><b>Arial Black, all capitals.</b> The face a default setting picks.</span></div>
+            <div class="sheet__cell sheet__cell--split" role="cell"><span class="sheet__aa sheet__aa--b" aria-hidden="true">Aa</span><span class="sheet__note"><b>Tenor Sans, lowercase.</b> Its own face, for every word it says.</span></div>
+          </div>
+          <div class="sheet__row" role="row">
+            <p class="sheet__key label" role="rowheader">Color</p>
+            <div class="sheet__cell sheet__cell--split" role="cell"><span class="sheet__chips" aria-hidden="true"><i style="--c: #1257F0"></i><i style="--c: #FFCF0A"></i><i style="--c: #E21B28"></i></span><span class="sheet__note"><b>Cobalt, signal yellow, red.</b> Three colors at full volume.</span></div>
+            <div class="sheet__cell sheet__cell--split" role="cell"><span class="sheet__chips" aria-hidden="true"><i style="--c: #6E0F2E"></i><i style="--c: #F3EDE2"></i><i style="--c: #C9A36A"></i></span><span class="sheet__note"><b>Oxblood, bone, a line of brass.</b> One color and what supports it.</span></div>
+          </div>
+          <div class="sheet__row" role="row">
+            <p class="sheet__key label" role="rowheader">Voice</p>
+            <div class="sheet__cell" role="cell"><span class="sheet__voice sheet__voice--a">Best quality skincare for everyone!</span></div>
+            <div class="sheet__cell" role="cell"><span class="sheet__voice sheet__voice--b">Calm care for skin that reacts to everything.</span></div>
+          </div>
+          <div class="sheet__row" role="row">
+            <p class="sheet__key label" role="rowheader">Promise</p>
+            <div class="sheet__cell" role="cell"><span class="sheet__note sheet__note--lg">Everything, to everyone, at half price.</span></div>
+            <div class="sheet__cell" role="cell"><span class="sheet__note sheet__note--lg">One thing, to one kind of skin.</span></div>
+          </div>
+        </div>
+
+        <figure class="feel" data-inview>
+          <div class="feel__head">
+            <h3 class="h3">What each one makes you feel</h3>
+            <p class="feel__key"><span><b class="feel__dot feel__dot--a" aria-hidden="true">A</b>the loud version</span><span><b class="feel__dot feel__dot--b" aria-hidden="true">B</b>the calm version</span></p>
+          </div>
+          <ul class="feel__rows">
+            <li style="--a: 0.90; --b: 0.36">
+              <span class="feel__pole">blends in</span>
+              <span class="feel__track" aria-hidden="true"><span class="feel__link"></span><b class="feel__dot feel__dot--a">A</b><b class="feel__dot feel__dot--b">B</b></span>
+              <span class="feel__pole">noticed at once</span>
+              <span class="visually-hidden">. A sits near "noticed at once". B sits between the two, closer to "blends in".</span>
+            </li>
+            <li style="--a: 0.13; --b: 0.85">
+              <span class="feel__pole">cheap</span>
+              <span class="feel__track" aria-hidden="true"><span class="feel__link"></span><b class="feel__dot feel__dot--a">A</b><b class="feel__dot feel__dot--b">B</b></span>
+              <span class="feel__pole">worth paying for</span>
+              <span class="visually-hidden">. A sits near "cheap". B sits near "worth paying for".</span>
+            </li>
+            <li style="--a: 0.20; --b: 0.80">
+              <span class="feel__pole">could be anyone</span>
+              <span class="feel__track" aria-hidden="true"><span class="feel__link"></span><b class="feel__dot feel__dot--a">A</b><b class="feel__dot feel__dot--b">B</b></span>
+              <span class="feel__pole">unmistakable</span>
+              <span class="visually-hidden">. A sits near "could be anyone". B sits near "unmistakable".</span>
+            </li>
+            <li style="--a: 0.10; --b: 0.86">
+              <span class="feel__pole">for everyone</span>
+              <span class="feel__track" aria-hidden="true"><span class="feel__link"></span><b class="feel__dot feel__dot--a">A</b><b class="feel__dot feel__dot--b">B</b></span>
+              <span class="feel__pole">for me</span>
+              <span class="visually-hidden">. A sits near "for everyone". B sits near "for me".</span>
+            </li>
+            <li style="--a: 0.12; --b: 0.90">
+              <span class="feel__pole">pushed</span>
+              <span class="feel__track" aria-hidden="true"><span class="feel__link"></span><b class="feel__dot feel__dot--a">A</b><b class="feel__dot feel__dot--b">B</b></span>
+              <span class="feel__pole">at ease</span>
+              <span class="visually-hidden">. A sits near "pushed". B sits near "at ease".</span>
+            </li>
+            <li style="--a: 0.30; --b: 0.77">
+              <span class="feel__pole">forgotten</span>
+              <span class="feel__track" aria-hidden="true"><span class="feel__link"></span><b class="feel__dot feel__dot--a">A</b><b class="feel__dot feel__dot--b">B</b></span>
+              <span class="feel__pole">remembered</span>
+              <span class="visually-hidden">. A sits near "forgotten". B sits near "remembered".</span>
+            </li>
+          </ul>
+          <figcaption class="figcap"><b>Figure 2.</b> Our own reading of the two versions, drawn as an illustration. It is not survey data.</figcaption>
+        </figure>
+
+        <p class="identity__turn">Loud wins the first glance. <em>Calm wins what comes after it.</em></p>
+      </div>
+    </section>
+
+    <!-- ============ The research ============ -->
+    <section class="plate plate--ivory science" id="science" aria-labelledby="science-title" data-spy-as="top">
+      <div class="frame frame--section">
+        <header class="science__head">
+          <h2 class="h2" id="science-title" data-reveal>People form an impression in milliseconds, <em>long before you say a word.</em></h2>
+          <p class="lead">Two studies put a number on it. Play one second and watch where the first impression lands.</p>
+        </header>
+
+        <div class="first">
+          <!-- One second, in real time. The picture is shown for 50 ms when the run starts. -->
+          <figure class="clock plate plate--ink" data-clock data-dock-hide>
+            <div class="clock__bar">
+              <p class="label">one second, in real time</p>
+              <p class="clock__read" aria-hidden="true"><span data-clock-read>0</span> ms</p>
+            </div>
+            <div class="clock__stage">
+              <div class="clock__view" aria-hidden="true">
+                <img data-clock-flash src="assets/img/demo/exemplar-calm-1000.webp" width="1000" height="1250" alt="" loading="lazy" decoding="async">
+                <span class="clock__hint">the picture<br>appears here<br>for 50 ms</span>
+              </div>
+              <div class="clock__ruler" aria-hidden="true">
+                <span class="clock__ticks"></span>
+                <span class="clock__fill"></span>
+                <span class="clock__pin" data-at="50" style="--at: .05"><b>1</b></span>
+                <span class="clock__pin" data-at="100" style="--at: .1"><b>2</b></span>
+                <span class="clock__pin" data-at="500" style="--at: .5"><b>3</b></span>
+                <span class="clock__pin" data-at="1000" style="--at: 1"><b>4</b></span>
+                <span class="clock__head"></span>
+                <span class="clock__scale"><i>0</i><i>250</i><i>500</i><i>750</i><i>1,000 ms</i></span>
+              </div>
+            </div>
+            <ol class="clock__notes">
+              <li data-at="50"><b>50 ms</b><span>A web page's visual appeal is already rated.</span><small>Lindgaard et al., 2006</small></li>
+              <li data-at="100"><b>100 ms</b><span>A stranger's face is judged for trust, competence and likeability.</span><small>Willis &amp; Todorov, 2006</small></li>
+              <li data-at="500"><b>500 ms</b><span>Five times longer. People grow more confident, and a little harsher.</span><small>Willis &amp; Todorov, 2006</small></li>
+              <li data-at="1000"><b>1,000 ms</b><span>A full second. The judgment has stopped moving. Only confidence still grows.</span><small>Willis &amp; Todorov, 2006</small></li>
+            </ol>
+            <div class="clock__actions">
+              <button class="btn btn--sm" type="button" data-clock-play><span data-clock-label>Play one second</span> <span class="btn__ico"><i data-lucide="play"></i></span></button>
+              <button class="clock__slow" type="button" data-clock-slow><i data-lucide="clock"></i>Play it ten times slower</button>
+              <p class="visually-hidden" role="status" data-clock-status></p>
+            </div>
+            <figcaption class="clock__cap">
+              <p class="figcap"><b>Figure 3.</b> What two studies measured inside the first second of seeing a web page and a face.</p>
+              <p class="src">Lindgaard, G., Fernandes, G., Dudek, C., &amp; Brown, J. (2006). Attention web designers: You have 50 milliseconds to make a good first impression! <b>Behaviour &amp; Information Technology</b>, 25(2), 115–126. <a class="src__link" href="https://doi.org/10.1080/01449290500330448" target="_blank" rel="noopener">Read the paper<i data-lucide="arrow-up-right"></i><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+              <p class="src">Willis, J., &amp; Todorov, A. (2006). First impressions: Making up your mind after a 100-ms exposure to a face. <b>Psychological Science</b>, 17(7), 592–598. <a class="src__link" href="https://doi.org/10.1111/j.1467-9280.2006.01750.x" target="_blank" rel="noopener">Read the paper<i data-lucide="arrow-up-right"></i><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </figcaption>
+          </figure>
+
+            <article class="finding finding--solo">
+              <div class="finding__fig"><svg class="fig" viewBox="0 0 240 296" aria-hidden="true" focusable="false"><defs><pattern id="wf-all" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="6.4" class="mu-fill"/></pattern><pattern id="wf-hit" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="7.4" class="ac"/></pattern></defs><rect x="0" y="0" width="240" height="240" fill="url(#wf-all)" stroke="none"/><rect x="0" y="0" width="240" height="96" fill="url(#wf-hit)" stroke="none"/><rect x="0" y="96" width="144" height="24" fill="url(#wf-hit)" stroke="none"/><text x="4" y="288" class="t-big t-ac">46.1%</text><text x="104" y="275">of all comments were about</text><text x="104" y="288">how the site looked</text></svg></div>
+              <h3 class="h3">Credible <em>by design</em></h3>
+              <p>Asked what made a website credible, people commented on how it looked more often than on anything else.</p>
+              <p class="src">Fogg, B. J., et al. (2002). How do people evaluate a web site's credibility? Stanford Persuasive Technology Lab.</p>
+            </article>
+        </div>
+
+        <header class="science__more">
+          <h3 class="h3">What the rest of the research says</h3>
+          <p>Twelve findings we return to, each with the paper it comes from.</p>
+        </header>
+
+        <div class="tabs" data-tabs>
+          <div class="tabs__list" role="tablist" aria-label="Research themes">
+            <button class="tabs__tab" type="button" role="tab" id="tab-identity" aria-controls="panel-identity" aria-selected="true">Identity</button>
+            <button class="tabs__tab" type="button" role="tab" id="tab-desire" aria-controls="panel-desire" aria-selected="false" tabindex="-1">Desire</button>
+            <button class="tabs__tab" type="button" role="tab" id="tab-memory" aria-controls="panel-memory" aria-selected="false" tabindex="-1">Memory</button>
+            <button class="tabs__tab" type="button" role="tab" id="tab-influence" aria-controls="panel-influence" aria-selected="false" tabindex="-1">Influence</button>
+          </div>
+          <div class="tabs__panel" role="tabpanel" id="panel-identity" aria-labelledby="tab-identity" tabindex="0">
+            <article class="finding">
+              <div class="finding__fig"><svg class="fig" viewBox="0 0 240 110" aria-hidden="true" focusable="false"><polygon points="120.0,24.0 151.4,46.8 139.4,83.7 100.6,83.7 88.6,46.8" class="mu"/><line x1="120" y1="57" x2="120.0" y2="24.0" class="mu"/><line x1="120" y1="57" x2="151.4" y2="46.8" class="mu"/><line x1="120" y1="57" x2="139.4" y2="83.7" class="mu"/><line x1="120" y1="57" x2="100.6" y2="83.7" class="mu"/><line x1="120" y1="57" x2="88.6" y2="46.8" class="mu"/><circle cx="120.0" cy="24.0" r="3.6" class="ac"/><circle cx="151.4" cy="46.8" r="3.6" class="ac"/><circle cx="139.4" cy="83.7" r="3.6" class="ac"/><circle cx="100.6" cy="83.7" r="3.6" class="ac"/><circle cx="88.6" cy="46.8" r="3.6" class="ac"/><text x="120.0" y="16.0" text-anchor="middle">sincerity</text><text x="159.4" y="49.8" text-anchor="start">excitement</text><text x="147.4" y="89.7" text-anchor="start">competence</text><text x="92.6" y="89.7" text-anchor="end">sophistication</text><text x="80.6" y="49.8" text-anchor="end">ruggedness</text></svg></div>
+              <h3 class="h3">Brands have <em>personalities</em></h3>
+              <p>People describe brands the way they describe people, along five traits.</p>
+              <p class="src">Aaker, J. L. (1997). Dimensions of brand personality. <b>Journal of Marketing Research</b>, 34(3), 347–356. <a class="src__link" href="https://doi.org/10.1177/002224379703400304" target="_blank" rel="noopener">Read the paper<i data-lucide="arrow-up-right"></i><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </article>
+            <article class="finding">
+              <div class="finding__fig"><svg class="fig" viewBox="0 0 240 110" aria-hidden="true" focusable="false"><text x="8" y="25">hue</text><rect x="66" y="12" width="18" height="20" rx="2" fill="hsl(350 62% 52%)" stroke="none"/><rect x="87" y="12" width="18" height="20" rx="2" fill="hsl(20 62% 52%)" stroke="none"/><rect x="108" y="12" width="18" height="20" rx="2" fill="hsl(45 62% 52%)" stroke="none"/><rect x="129" y="12" width="18" height="20" rx="2" fill="hsl(140 62% 52%)" stroke="none"/><rect x="150" y="12" width="18" height="20" rx="2" fill="hsl(185 62% 52%)" stroke="none"/><rect x="171" y="12" width="18" height="20" rx="2" fill="hsl(220 62% 52%)" stroke="none"/><rect x="192" y="12" width="18" height="20" rx="2" fill="hsl(265 62% 52%)" stroke="none"/><rect x="213" y="12" width="18" height="20" rx="2" fill="hsl(315 62% 52%)" stroke="none"/><text x="8" y="56">saturation</text><rect x="66" y="43" width="18" height="20" rx="2" fill="hsl(14 0% 42%)" stroke="none"/><rect x="87" y="43" width="18" height="20" rx="2" fill="hsl(14 12% 42%)" stroke="none"/><rect x="108" y="43" width="18" height="20" rx="2" fill="hsl(14 25% 42%)" stroke="none"/><rect x="129" y="43" width="18" height="20" rx="2" fill="hsl(14 40% 42%)" stroke="none"/><rect x="150" y="43" width="18" height="20" rx="2" fill="hsl(14 55% 42%)" stroke="none"/><rect x="171" y="43" width="18" height="20" rx="2" fill="hsl(14 70% 42%)" stroke="none"/><rect x="192" y="43" width="18" height="20" rx="2" fill="hsl(14 85% 42%)" stroke="none"/><rect x="213" y="43" width="18" height="20" rx="2" fill="hsl(14 100% 42%)" stroke="none"/><text x="8" y="87">value</text><rect x="66" y="74" width="18" height="20" rx="2" fill="hsl(14 55% 12%)" stroke="none"/><rect x="87" y="74" width="18" height="20" rx="2" fill="hsl(14 55% 22%)" stroke="none"/><rect x="108" y="74" width="18" height="20" rx="2" fill="hsl(14 55% 32%)" stroke="none"/><rect x="129" y="74" width="18" height="20" rx="2" fill="hsl(14 55% 42%)" stroke="none"/><rect x="150" y="74" width="18" height="20" rx="2" fill="hsl(14 55% 54%)" stroke="none"/><rect x="171" y="74" width="18" height="20" rx="2" fill="hsl(14 55% 66%)" stroke="none"/><rect x="192" y="74" width="18" height="20" rx="2" fill="hsl(14 55% 78%)" stroke="none"/><rect x="213" y="74" width="18" height="20" rx="2" fill="hsl(14 55% 90%)" stroke="none"/></svg></div>
+              <h3 class="h3">Color sets <em>the character</em></h3>
+              <p>A color's hue points a brand toward a personality. Its saturation and value turn that up or down.</p>
+              <p class="src">Labrecque, L. I., &amp; Milne, G. R. (2012). Exciting red and competent blue: The importance of color in marketing. <b>Journal of the Academy of Marketing Science</b>, 40(5), 711–727. <a class="src__link" href="https://doi.org/10.1007/s11747-010-0245-y" target="_blank" rel="noopener">Read the paper<i data-lucide="arrow-up-right"></i><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </article>
+            <article class="finding">
+              <div class="finding__fig"><svg class="fig" viewBox="0 0 240 110" aria-hidden="true" focusable="false"><line x1="30" y1="10" x2="30" y2="68" class="mu"/><circle cx="30" cy="25.1" r="4.4" class="ac"/><text x="30" y="85" text-anchor="middle">elaborate</text><line x1="66" y1="10" x2="66" y2="68" class="mu"/><circle cx="66" cy="51.8" r="4.4" class="ac"/><text x="66" y="98" text-anchor="middle">harmony</text><line x1="102" y1="10" x2="102" y2="68" class="mu"/><circle cx="102" cy="36.7" r="4.4" class="ac"/><text x="102" y="85" text-anchor="middle">natural</text><line x1="138" y1="10" x2="138" y2="68" class="mu"/><circle cx="138" cy="59.9" r="4.4" class="ac"/><text x="138" y="98" text-anchor="middle">flourish</text><line x1="174" y1="10" x2="174" y2="68" class="mu"/><circle cx="174" cy="27.4" r="4.4" class="ac"/><text x="174" y="85" text-anchor="middle">weight</text><line x1="210" y1="10" x2="210" y2="68" class="mu"/><circle cx="210" cy="46.0" r="4.4" class="ac"/><text x="210" y="98" text-anchor="middle">compressed</text></svg></div>
+              <h3 class="h3">Typefaces <em>leave impressions</em></h3>
+              <p>Six design traits of a typeface, from its weight to its flourish, shape the impression it makes.</p>
+              <p class="src">Henderson, P. W., Giese, J. L., &amp; Cote, J. A. (2004). Impression management using typeface design. <b>Journal of Marketing</b>, 68(4), 60–72. <a class="src__link" href="https://doi.org/10.1509/jmkg.68.4.60.42736" target="_blank" rel="noopener">Read the paper<i data-lucide="arrow-up-right"></i><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </article>
+          </div>
+          <div class="tabs__panel" role="tabpanel" id="panel-desire" aria-labelledby="tab-desire" tabindex="0">
+            <article class="finding">
+              <div class="finding__fig"><svg class="fig" viewBox="0 0 240 110" aria-hidden="true" focusable="false"><rect x="55" y="12" width="38" height="7" rx="2" class="mu"/><rect x="46" y="20" width="56" height="60" rx="11" class="mu"/><circle cx="57" cy="72" r="4.7" class="solid"/><circle cx="68.5" cy="72" r="4.7" class="solid"/><circle cx="80" cy="72" r="4.7" class="solid"/><circle cx="91.5" cy="72" r="4.7" class="solid"/><circle cx="62.5" cy="61.5" r="4.7" class="solid"/><circle cx="74" cy="61.5" r="4.7" class="solid"/><circle cx="85.5" cy="61.5" r="4.7" class="solid"/><circle cx="57" cy="51" r="4.7" class="solid"/><circle cx="68.5" cy="51" r="4.7" class="solid"/><circle cx="80" cy="51" r="4.7" class="solid"/><text x="74" y="98" text-anchor="middle">a full jar</text><rect x="147" y="12" width="38" height="7" rx="2" class="mu"/><rect x="138" y="20" width="56" height="60" rx="11" class="mu"/><circle cx="159" cy="72" r="4.7" class="ac"/><circle cx="173" cy="72" r="4.7" class="ac"/><text x="166" y="98" text-anchor="middle" class="t-ac">a nearly empty jar</text></svg></div>
+              <h3 class="h3">Scarcity <em>raises value</em></h3>
+              <p>The same cookies were rated more desirable from a nearly empty jar than from a full one.</p>
+              <p class="src">Worchel, S., Lee, J., &amp; Adewole, A. (1975). Effects of supply and demand on ratings of object value. <b>Journal of Personality and Social Psychology</b>, 32(5), 906–914. <a class="src__link" href="https://doi.org/10.1037/0022-3514.32.5.906" target="_blank" rel="noopener">Read the paper<i data-lucide="arrow-up-right"></i><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </article>
+            <article class="finding">
+              <div class="finding__fig"><svg class="fig" viewBox="0 0 240 110" aria-hidden="true" focusable="false"><line x1="20" y1="78" x2="222" y2="78" class="mu"/><path d="M28 64C60 60 84 22 106 22C130 22 152 52 214 68" class="acs" stroke-width="1.6"/><line x1="28" y1="74" x2="28" y2="82"/><line x1="214" y1="74" x2="214" y2="82"/><line x1="106" y1="22" x2="106" y2="82" class="acs" stroke-dasharray="2 3"/><g transform="translate(106 22) scale(0.04)" class="ac"><use href="#ss-star"/></g><text x="28" y="94" text-anchor="middle">now</text><text x="106" y="94" text-anchor="middle" class="t-ac">3 days away</text><text x="214" y="94" text-anchor="end">much later</text><text x="122" y="20">what people offered</text><text x="222" y="106" text-anchor="end" class="t-note">schematic</text></svg></div>
+              <h3 class="h3">Waiting is <em>part of the reward</em></h3>
+              <p>Asked what they would pay for a kiss from a movie star, people offered the most for one three days away.</p>
+              <p class="src">Loewenstein, G. (1987). Anticipation and the valuation of delayed consumption. <b>The Economic Journal</b>, 97(387), 666. <a class="src__link" href="https://doi.org/10.2307/2232929" target="_blank" rel="noopener">Read the paper<i data-lucide="arrow-up-right"></i><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </article>
+            <article class="finding">
+              <div class="finding__fig"><svg class="fig" viewBox="0 0 240 110" aria-hidden="true" focusable="false"><line x1="20" y1="52" x2="94" y2="52" stroke-width="1.6"/><circle cx="94" cy="52" r="3.4" class="solid"/><line x1="146" y1="52" x2="202" y2="52" stroke-dasharray="2 4"/><g transform="translate(212 52) scale(0.042)" class="ac"><use href="#ss-star"/></g><path d="M98 64v5h44v-5" class="acs"/><text x="57" y="40" text-anchor="middle">what you know</text><text x="176" y="40" text-anchor="middle">what you want to know</text><text x="120" y="84" text-anchor="middle" class="t-ac">the gap</text></svg></div>
+              <h3 class="h3">Curiosity needs <em>a gap</em></h3>
+              <p>Curiosity begins when people notice a gap between what they know and what they want to know.</p>
+              <p class="src">Loewenstein, G. (1994). The psychology of curiosity: A review and reinterpretation. <b>Psychological Bulletin</b>, 116(1), 75–98. <a class="src__link" href="https://doi.org/10.1037/0033-2909.116.1.75" target="_blank" rel="noopener">Read the paper<i data-lucide="arrow-up-right"></i><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </article>
+          </div>
+          <div class="tabs__panel" role="tabpanel" id="panel-memory" aria-labelledby="tab-memory" tabindex="0">
+            <article class="finding">
+              <div class="finding__fig"><svg class="fig" viewBox="0 0 240 110" aria-hidden="true" focusable="false"><g transform="translate(30 42) scale(0.052)" class="ac" opacity="0.14"><use href="#ss-star"/></g><g transform="translate(66 42) scale(0.052)" class="ac" opacity="0.28"><use href="#ss-star"/></g><g transform="translate(102 42) scale(0.052)" class="ac" opacity="0.44"><use href="#ss-star"/></g><g transform="translate(138 42) scale(0.052)" class="ac" opacity="0.62"><use href="#ss-star"/></g><g transform="translate(174 42) scale(0.052)" class="ac" opacity="0.8"><use href="#ss-star"/></g><g transform="translate(210 42) scale(0.052)" class="ac" opacity="1"><use href="#ss-star"/></g><line x1="24" y1="74" x2="212" y2="74" class="mu"/><path d="M207 70l6 4l-6 4" class="mu"/><text x="24" y="92">seen once</text><text x="216" y="92" text-anchor="end">seen again and again</text></svg></div>
+              <h3 class="h3">Familiar becomes <em>liked</em></h3>
+              <p>Seeing something again and again makes people like it more, with no other reason needed.</p>
+              <p class="src">Zajonc, R. B. (1968). Attitudinal effects of mere exposure. <b>Journal of Personality and Social Psychology</b>, 9(2, Pt. 2), 1–27. <a class="src__link" href="https://doi.org/10.1037/h0025848" target="_blank" rel="noopener">Read the paper<i data-lucide="arrow-up-right"></i><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </article>
+            <article class="finding">
+              <div class="finding__fig"><svg class="fig" viewBox="0 0 240 110" aria-hidden="true" focusable="false"><circle cx="28" cy="34" r="6.4" class="mu"/><circle cx="51" cy="34" r="6.4" class="mu"/><circle cx="74" cy="34" r="6.4" class="mu"/><circle cx="97" cy="34" r="6.4" class="mu"/><circle cx="120" cy="34" r="6.4" class="mu"/><g transform="translate(143 34) scale(0.05)" class="ac"><use href="#ss-star"/></g><circle cx="166" cy="34" r="6.4" class="mu"/><circle cx="189" cy="34" r="6.4" class="mu"/><circle cx="212" cy="34" r="6.4" class="mu"/><circle cx="28" cy="64" r="6.4" class="mu"/><circle cx="51" cy="64" r="6.4" class="mu"/><circle cx="74" cy="64" r="6.4" class="mu"/><circle cx="97" cy="64" r="6.4" class="mu"/><circle cx="120" cy="64" r="6.4" class="mu"/><circle cx="143" cy="64" r="6.4" class="mu"/><circle cx="166" cy="64" r="6.4" class="mu"/><circle cx="189" cy="64" r="6.4" class="mu"/><circle cx="212" cy="64" r="6.4" class="mu"/><text x="120" y="98" text-anchor="middle">seventeen alike, one apart</text></svg></div>
+              <h3 class="h3">Different gets <em>remembered</em></h3>
+              <p>In a list of similar items, the one that stands apart is the one people recall.</p>
+              <p class="src">von Restorff, H. (1933). Über die Wirkung von Bereichsbildungen im Spurenfeld. <b>Psychologische Forschung</b>, 18(1), 299–342. <a class="src__link" href="https://doi.org/10.1007/BF02409636" target="_blank" rel="noopener">Read the paper<i data-lucide="arrow-up-right"></i><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </article>
+            <article class="finding">
+              <div class="finding__fig"><svg class="fig" viewBox="0 0 240 110" aria-hidden="true" focusable="false"><path d="M20 70C50 66 62 28 92 26C116 24 128 60 160 58C184 56 200 44 220 40" class="mu" stroke-width="1.6"/><circle cx="92" cy="26" r="4.6" class="ac"/><circle cx="220" cy="40" r="4.6" class="ac"/><text x="92" y="14" text-anchor="middle" class="t-ac">the peak</text><text x="222" y="28" text-anchor="end" class="t-ac">the end</text><path d="M20 84v5h200v-5" class="mu"/><text x="120" y="103" text-anchor="middle">how long it lasted</text></svg></div>
+              <h3 class="h3">Peaks and endings <em>stay</em></h3>
+              <p>People judge a past experience by its most intense moment and by how it ended, and largely ignore how long it lasted.</p>
+              <p class="src">Kahneman, D., Fredrickson, B. L., Schreiber, C. A., &amp; Redelmeier, D. A. (1993). When more pain is preferred to less: Adding a better end. <b>Psychological Science</b>, 4(6), 401–405. <a class="src__link" href="https://doi.org/10.1111/j.1467-9280.1993.tb00589.x" target="_blank" rel="noopener">Read the paper<i data-lucide="arrow-up-right"></i><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </article>
+          </div>
+          <div class="tabs__panel" role="tabpanel" id="panel-influence" aria-labelledby="tab-influence" tabindex="0">
+            <article class="finding">
+              <div class="finding__fig"><svg class="fig" viewBox="0 0 240 110" aria-hidden="true" focusable="false"><circle cx="48" cy="52" r="15" class="ac"/><text x="48" y="84" text-anchor="middle" class="t-ac">warm manner</text><line x1="66" y1="48.2" x2="150" y2="28" class="mu"/><circle cx="160" cy="28" r="10" class="tint"/><circle cx="160" cy="28" r="10" class="mu"/><text x="176" y="31">appearance</text><line x1="66" y1="55.8" x2="150" y2="76" class="mu"/><circle cx="160" cy="76" r="10" class="tint"/><circle cx="160" cy="76" r="10" class="mu"/><text x="176" y="79">accent</text></svg></div>
+              <h3 class="h3">One trait <em>colors the rest</em></h3>
+              <p>Students who saw a lecturer behave warmly also rated his appearance and accent as more appealing, without noticing the link.</p>
+              <p class="src">Nisbett, R. E., &amp; Wilson, T. D. (1977). The halo effect: Evidence for unconscious alteration of judgments. <b>Journal of Personality and Social Psychology</b>, 35(4), 250–256. <a class="src__link" href="https://doi.org/10.1037/0022-3514.35.4.250" target="_blank" rel="noopener">Read the paper<i data-lucide="arrow-up-right"></i><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </article>
+            <article class="finding">
+              <div class="finding__fig"><svg class="fig" viewBox="0 0 240 110" aria-hidden="true" focusable="false"><line x1="32" y1="80" x2="111.2" y2="34" class="mu"/><circle cx="32" cy="84" r="3.6" class="solid"/><line x1="54" y1="80" x2="113.4" y2="34" class="mu"/><circle cx="54" cy="84" r="3.6" class="solid"/><line x1="76" y1="80" x2="115.6" y2="34" class="mu"/><circle cx="76" cy="84" r="3.6" class="solid"/><line x1="98" y1="80" x2="117.8" y2="34" class="mu"/><circle cx="98" cy="84" r="3.6" class="solid"/><line x1="120" y1="80" x2="120.0" y2="34" class="mu"/><circle cx="120" cy="84" r="3.6" class="solid"/><line x1="142" y1="80" x2="122.2" y2="34" class="mu"/><circle cx="142" cy="84" r="3.6" class="solid"/><line x1="164" y1="80" x2="124.4" y2="34" class="mu"/><circle cx="164" cy="84" r="3.6" class="solid"/><line x1="186" y1="80" x2="126.6" y2="34" class="mu"/><circle cx="186" cy="84" r="3.6" class="solid"/><line x1="208" y1="80" x2="128.8" y2="34" class="mu"/><circle cx="208" cy="84" r="3.6" class="solid"/><g transform="translate(120 24) scale(0.06)" class="ac"><use href="#ss-star"/></g><text x="136" y="27">the performer</text><text x="120" y="103" text-anchor="middle">the audience</text></svg></div>
+              <h3 class="h3">Audiences form <em>one-sided bonds</em></h3>
+              <p>Viewers come to feel they know the people they watch. Researchers named it para-social interaction in 1956.</p>
+              <p class="src">Horton, D., &amp; Wohl, R. R. (1956). Mass communication and para-social interaction: Observations on intimacy at a distance. <b>Psychiatry</b>, 19(3), 215–229. <a class="src__link" href="https://doi.org/10.1080/00332747.1956.11023049" target="_blank" rel="noopener">Read the paper<i data-lucide="arrow-up-right"></i><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </article>
+            <article class="finding">
+              <div class="finding__fig"><svg class="fig" viewBox="0 0 240 110" aria-hidden="true" focusable="false"><circle cx="39" cy="14" r="3.1" class="mu-fill"/><circle cx="57" cy="14" r="3.1" class="mu-fill"/><circle cx="75" cy="14" r="6.2" class="ac"/><circle cx="93" cy="14" r="3.1" class="mu-fill"/><circle cx="111" cy="14" r="3.1" class="mu-fill"/><circle cx="129" cy="14" r="3.1" class="mu-fill"/><circle cx="147" cy="14" r="3.1" class="mu-fill"/><circle cx="165" cy="14" r="3.1" class="mu-fill"/><circle cx="183" cy="14" r="3.1" class="mu-fill"/><circle cx="201" cy="14" r="3.1" class="mu-fill"/><circle cx="39" cy="35" r="3.1" class="mu-fill"/><circle cx="57" cy="35" r="3.1" class="mu-fill"/><circle cx="75" cy="35" r="3.1" class="mu-fill"/><circle cx="93" cy="35" r="3.1" class="mu-fill"/><circle cx="111" cy="35" r="3.1" class="mu-fill"/><circle cx="129" cy="35" r="3.1" class="mu-fill"/><circle cx="147" cy="35" r="3.1" class="mu-fill"/><circle cx="165" cy="35" r="6.2" class="ac"/><circle cx="183" cy="35" r="3.1" class="mu-fill"/><circle cx="201" cy="35" r="3.1" class="mu-fill"/><circle cx="39" cy="56" r="3.1" class="mu-fill"/><circle cx="57" cy="56" r="3.1" class="mu-fill"/><circle cx="75" cy="56" r="3.1" class="mu-fill"/><circle cx="93" cy="56" r="3.1" class="mu-fill"/><circle cx="111" cy="56" r="6.2" class="ac"/><circle cx="129" cy="56" r="3.1" class="mu-fill"/><circle cx="147" cy="56" r="3.1" class="mu-fill"/><circle cx="165" cy="56" r="3.1" class="mu-fill"/><circle cx="183" cy="56" r="3.1" class="mu-fill"/><circle cx="201" cy="56" r="3.1" class="mu-fill"/><circle cx="39" cy="77" r="3.1" class="mu-fill"/><circle cx="57" cy="77" r="3.1" class="mu-fill"/><circle cx="75" cy="77" r="3.1" class="mu-fill"/><circle cx="93" cy="77" r="3.1" class="mu-fill"/><circle cx="111" cy="77" r="3.1" class="mu-fill"/><circle cx="129" cy="77" r="3.1" class="mu-fill"/><circle cx="147" cy="77" r="3.1" class="mu-fill"/><circle cx="165" cy="77" r="3.1" class="mu-fill"/><circle cx="183" cy="77" r="3.1" class="mu-fill"/><circle cx="201" cy="77" r="6.2" class="ac"/><text x="120" y="103" text-anchor="middle">the same songs, a different hit each time</text></svg></div>
+              <h3 class="h3">Popularity <em>compounds</em></h3>
+              <p>In a music market with 14,341 listeners, success grew more unequal and harder to predict once people could see what others chose.</p>
+              <p class="src">Salganik, M. J., Dodds, P. S., &amp; Watts, D. J. (2006). Experimental study of inequality and unpredictability in an artificial cultural market. <b>Science</b>, 311(5762), 854–856. <a class="src__link" href="https://doi.org/10.1126/science.1121066" target="_blank" rel="noopener">Read the paper<i data-lucide="arrow-up-right"></i><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03  The Journal: editorial case studies ============ -->
+    <section class="plate plate--ink journal grain" id="journal" aria-labelledby="journal-title">
+      <div class="frame frame--section">
+        <header class="journal__head">
+          <h2 class="h2" id="journal-title" data-reveal>We study what <em>makes stars.</em></h2>
+          <p class="lead">From global artists to influential brands, we explore the psychological mechanisms behind attention, desirability, identity, and cultural influence.</p>
+        </header>
+
+        <!-- Each card shows the reel cover from assets/thumbs/ and opens Instagram in a new tab.
+             To point a card at its own reel, replace href and remove data-bind-href. -->
+        <ul class="cases" aria-label="Editorial Case Studies">
+          <li>
+            <a class="case" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url">
+              <span class="case__frame">
+                <img class="case__cover" src="assets/thumbs/the-weeknd-900.webp"
+                     srcset="assets/thumbs/the-weeknd-600.webp 600w, assets/thumbs/the-weeknd-900.webp 900w"
+                     sizes="(max-width: 760px) 76vw, (max-width: 1000px) 46vw, 30vw"
+                     width="900" height="1600" loading="lazy" decoding="async"
+                     alt="Reel cover: can a name retire?">
+              </span>
+              <span class="case__text">
+                <em class="case__name">The Weeknd</em>
+                <span class="case__topic">Brand Identity</span>
+              </span>
+              <span class="case__go" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
+              <span class="visually-hidden">Opens Instagram in a new tab</span>
+            </a>
+          </li>
+          <li>
+            <a class="case" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url">
+              <span class="case__frame">
+                <img class="case__cover" src="assets/thumbs/alexa-demie-900.webp"
+                     srcset="assets/thumbs/alexa-demie-600.webp 600w, assets/thumbs/alexa-demie-900.webp 900w"
+                     sizes="(max-width: 760px) 76vw, (max-width: 1000px) 46vw, 30vw"
+                     width="900" height="1600" loading="lazy" decoding="async"
+                     alt="Reel cover: doing less, getting more">
+              </span>
+              <span class="case__text">
+                <em class="case__name">Alexa Demie</em>
+                <span class="case__topic">The Psychology of Mystery</span>
+              </span>
+              <span class="case__go" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
+              <span class="visually-hidden">Opens Instagram in a new tab</span>
+            </a>
+          </li>
+          <li>
+            <a class="case" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url">
+              <span class="case__frame">
+                <img class="case__cover" src="assets/thumbs/rihanna-900.webp"
+                     srcset="assets/thumbs/rihanna-600.webp 600w, assets/thumbs/rihanna-900.webp 900w"
+                     sizes="(max-width: 760px) 76vw, (max-width: 1000px) 46vw, 30vw"
+                     width="900" height="1600" loading="lazy" decoding="async"
+                     alt="Reel cover: can a wait sell?">
+              </span>
+              <span class="case__text">
+                <em class="case__name">Rihanna</em>
+                <span class="case__topic">The Psychology of Anticipation</span>
+              </span>
+              <span class="case__go" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
+              <span class="visually-hidden">Opens Instagram in a new tab</span>
+            </a>
+          </li>
+          <li>
+            <a class="case" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url">
+              <span class="case__frame">
+                <img class="case__cover" src="assets/thumbs/hailey-bieber-900.webp"
+                     srcset="assets/thumbs/hailey-bieber-600.webp 600w, assets/thumbs/hailey-bieber-900.webp 900w"
+                     sizes="(max-width: 760px) 76vw, (max-width: 1000px) 46vw, 30vw"
+                     width="900" height="1600" loading="lazy" decoding="async"
+                     alt="Reel cover: viral for two words">
+              </span>
+              <span class="case__text">
+                <em class="case__name">Hailey Bieber / Rhode</em>
+                <span class="case__topic">Consumer Psychology</span>
+              </span>
+              <span class="case__go" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
+              <span class="visually-hidden">Opens Instagram in a new tab</span>
+            </a>
+          </li>
+          <li>
+            <a class="case" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url">
+              <span class="case__frame">
+                <img class="case__cover" src="assets/thumbs/robert-pattinson-900.webp"
+                     srcset="assets/thumbs/robert-pattinson-600.webp 600w, assets/thumbs/robert-pattinson-900.webp 900w"
+                     sizes="(max-width: 760px) 76vw, (max-width: 1000px) 46vw, 30vw"
+                     width="900" height="1600" loading="lazy" decoding="async"
+                     alt="Reel cover: can you erase first impressions?">
+              </span>
+              <span class="case__text">
+                <em class="case__name">Robert Pattinson</em>
+                <span class="case__topic">The Psychology of Reinvention</span>
+              </span>
+              <span class="case__go" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
+              <span class="visually-hidden">Opens Instagram in a new tab</span>
+            </a>
+          </li>
+          <li>
+            <a class="case" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url">
+              <span class="case__frame">
+                <img class="case__cover" src="assets/thumbs/raye-900.webp"
+                     srcset="assets/thumbs/raye-600.webp 600w, assets/thumbs/raye-900.webp 900w"
+                     sizes="(max-width: 760px) 76vw, (max-width: 1000px) 46vw, 30vw"
+                     width="900" height="1600" loading="lazy" decoding="async"
+                     alt="Reel cover: 11 Grammy nominations, no major label">
+              </span>
+              <span class="case__text">
+                <em class="case__name">RAYE</em>
+                <span class="case__topic">The Psychology of Independence</span>
+              </span>
+              <span class="case__go" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
+              <span class="visually-hidden">Opens Instagram in a new tab</span>
+            </a>
+          </li>
+        </ul>
+
+        <p class="journal__note"><b>Editorial case studies</b> are independent commentary. The artists and brands discussed are not Brand &amp; Psyche clients and have not endorsed the studio.</p>
+
+        <p class="journal__bridge" data-reveal>Now, let's build <em>your brand.</em></p>
+      </div>
+    </section>
+
+    <!-- ============ 04  Services ============ -->
+    <section class="plate plate--ivory services" id="services" aria-labelledby="services-title">
+      <div class="frame frame--section">
+        <header class="services__head">
+          <h2 class="h2" id="services-title" data-reveal>Your next chapter <em>starts here.</em></h2>
+          <p class="lead">Five ways to work with the lab, from a first-impression audit to a complete brand build.</p>
+        </header>
+
+        <div class="services__list" data-accordion>
+
+          <article class="service is-open">
+            <h3 class="service__head">
+              <button type="button" aria-expanded="true" aria-controls="svc-1" id="svc-1-btn">
+                <span class="service__no">01</span>
+                <span class="service__name">Mini Brand Audit</span>
+                <span class="service__price"><small>starting at</small><span data-bind="prices.miniAudit">$49</span></span>
+                <span class="service__toggle" aria-hidden="true"><i data-lucide="plus"></i></span>
+              </button>
+            </h3>
+            <div class="service__body" id="svc-1" role="region" aria-labelledby="svc-1-btn">
+              <div class="service__inner">
+                <div class="service__about">
+                  <p class="service__desc">A personalized first-impression analysis of your Instagram profile or website.</p>
+                  <p class="service__note"><i data-lucide="video-off"></i>No live consultation required.</p>
+                  <a class="btn" href="brand-audit.html">Get My Mini Audit <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span></a>
+                </div>
+                <div class="service__deliver">
+                  <h4 class="label">Deliverables</h4>
+                  <ul class="starlist">
+                    <li>Initial brand perception analysis.</li>
+                    <li>Three key strengths.</li>
+                    <li>Three opportunities for improvement.</li>
+                    <li>Practical recommendations.</li>
+                    <li>A concise PDF report.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service">
+            <h3 class="service__head">
+              <button type="button" aria-expanded="false" aria-controls="svc-2" id="svc-2-btn">
+                <span class="service__no">02</span>
+                <span class="service__name">Brand Psychology Audit</span>
+                <span class="service__price"><small>starting at</small><span data-bind="prices.psychologyAudit">$149</span></span>
+                <span class="service__toggle" aria-hidden="true"><i data-lucide="plus"></i></span>
+              </button>
+            </h3>
+            <div class="service__body" id="svc-2" role="region" aria-labelledby="svc-2-btn">
+              <div class="service__inner">
+                <div class="service__about">
+                  <p class="service__desc">An in-depth analysis of how your brand is perceived by its audience.</p>
+                  <a class="btn" href="#contact" data-prefill="Brand Psychology Audit">Request My Brand Audit <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span></a>
+                </div>
+                <div class="service__deliver">
+                  <h4 class="label">Deliverables</h4>
+                  <ul class="starlist">
+                    <li>Brand positioning analysis.</li>
+                    <li>Visual identity evaluation.</li>
+                    <li>Audience perception assessment.</li>
+                    <li>Messaging analysis.</li>
+                    <li>Competitor positioning.</li>
+                    <li>Strategic recommendations.</li>
+                    <li>Personalized PDF report.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service">
+            <h3 class="service__head">
+              <button type="button" aria-expanded="false" aria-controls="svc-3" id="svc-3-btn">
+                <span class="service__no">03</span>
+                <span class="service__name">Brand Strategy Consultation</span>
+                <span class="service__price"><small>starting at</small><span data-bind="prices.consultation">$250</span></span>
+                <span class="service__toggle" aria-hidden="true"><i data-lucide="plus"></i></span>
+              </button>
+            </h3>
+            <div class="service__body" id="svc-3" role="region" aria-labelledby="svc-3-btn">
+              <div class="service__inner">
+                <div class="service__about">
+                  <p class="service__desc">A private 60-minute strategy session designed to identify positioning opportunities, strengthen brand identity, and develop a focused growth strategy.</p>
+                  <a class="btn" href="#contact" data-prefill="Brand Strategy Consultation" data-booking>Book a Consultation <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span></a>
+                </div>
+                <div class="service__deliver">
+                  <h4 class="label">Deliverables</h4>
+                  <ul class="starlist">
+                    <li>Pre-session brand review.</li>
+                    <li>Private voice or video consultation.</li>
+                    <li>Personalized strategic recommendations.</li>
+                    <li>Written action plan.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service">
+            <h3 class="service__head">
+              <button type="button" aria-expanded="false" aria-controls="svc-4" id="svc-4-btn">
+                <span class="service__no">04</span>
+                <span class="service__name">Complete Brand Build</span>
+                <span class="service__price"><small>starting at</small><span data-bind="prices.brandBuild">$850</span></span>
+                <span class="service__toggle" aria-hidden="true"><i data-lucide="plus"></i></span>
+              </button>
+            </h3>
+            <div class="service__body" id="svc-4" role="region" aria-labelledby="svc-4-btn">
+              <div class="service__inner">
+                <div class="service__about">
+                  <p class="service__desc">A comprehensive brand development experience for entrepreneurs, creators, and businesses looking to establish or transform their identity.</p>
+                  <p class="service__note"><i data-lucide="file-text"></i>Final scope and pricing are determined before the project begins.</p>
+                  <a class="btn" href="#contact" data-prefill="Complete Brand Build">Start My Transformation <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span></a>
+                </div>
+                <div class="service__deliver">
+                  <h4 class="label">Deliverables may include</h4>
+                  <ul class="starlist starlist--cols">
+                    <li>Brand positioning.</li>
+                    <li>Target audience definition.</li>
+                    <li>Naming and messaging.</li>
+                    <li>Brand personality.</li>
+                    <li>Visual direction.</li>
+                    <li>Color palette.</li>
+                    <li>Typography.</li>
+                    <li>Social media direction.</li>
+                    <li>Content strategy.</li>
+                    <li>Brand guidelines.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service">
+            <h3 class="service__head">
+              <button type="button" aria-expanded="false" aria-controls="svc-5" id="svc-5-btn">
+                <span class="service__no">05</span>
+                <span class="service__name">Creative Direction &amp; Content</span>
+                <span class="service__price"><span class="service__custom">Custom pricing</span></span>
+                <span class="service__toggle" aria-hidden="true"><i data-lucide="plus"></i></span>
+              </button>
+            </h3>
+            <div class="service__body" id="svc-5" role="region" aria-labelledby="svc-5-btn">
+              <div class="service__inner">
+                <div class="service__about">
+                  <p class="service__desc">Strategic creative development for brands looking to strengthen their digital presence.</p>
+                  <a class="btn" href="#contact" data-prefill="Creative Direction &amp; Content">Discuss Your Project <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span></a>
+                </div>
+                <div class="service__deliver">
+                  <h4 class="label">Services may include</h4>
+                  <ul class="starlist starlist--cols">
+                    <li>Content strategy.</li>
+                    <li>Short-form video concepts.</li>
+                    <li>Scriptwriting.</li>
+                    <li>Visual storytelling.</li>
+                    <li>Creative campaigns.</li>
+                    <li>Editorial direction.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05  Who we work with ============ -->
+    <section class="plate plate--ivory audience" id="who" aria-labelledby="who-title" data-spy-as="services">
+      <div class="frame frame--section">
+        <header class="audience__head">
+          <h2 class="h2" id="who-title" data-reveal>For those building something <em>worth remembering.</em></h2>
+        </header>
+
+        <figure class="constellation" data-constellation>
+          <div class="constellation__sky" data-dock-hide>
+            <svg class="constellation__lines" viewBox="0 0 1000 600" aria-hidden="true">
+              <path pathLength="1" d="M80 300L191 200L363.5 120L636.5 120L809 200L920 300L809 400L636.5 480L363.5 480L191 400Z"/>
+            </svg>
+            <span class="constellation__corner" style="--x:8%;--y:50%" aria-hidden="true"></span>
+            <span class="constellation__corner" style="--x:92%;--y:50%" aria-hidden="true"></span>
+            <svg class="constellation__core" viewBox="-186 -186 372 372" aria-hidden="true"><use href="#ss-star"/></svg>
+            <ul class="constellation__nodes">
+              <li class="is-left" style="--x:19.1%;--y:33.33%;--i:0"><span>Entrepreneurs</span></li>
+              <li class="is-up" style="--x:36.35%;--y:20%;--i:1"><span>Independent artists</span></li>
+              <li class="is-up" style="--x:63.65%;--y:20%;--i:2"><span>Content creators</span></li>
+              <li class="is-right" style="--x:80.9%;--y:33.33%;--i:3"><span>Beauty and fashion brands</span></li>
+              <li class="is-right" style="--x:80.9%;--y:66.67%;--i:4"><span>Personal brands</span></li>
+              <li class="is-down" style="--x:63.65%;--y:80%;--i:5"><span>Small and growing businesses</span></li>
+              <li class="is-down" style="--x:36.35%;--y:80%;--i:6"><span>Coaches and consultants</span></li>
+              <li class="is-left" style="--x:19.1%;--y:66.67%;--i:7"><span>Creative professionals</span></li>
+            </ul>
+          </div>
+          <figcaption class="figcap"><b>Figure 4.</b> Who the lab is built for. This is an audience, not a client list.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 06  Our process ============ -->
+    <section class="plate plate--ivory process" id="process" aria-labelledby="process-title" data-spy-as="services">
+      <div class="frame frame--section">
+        <header class="process__head">
+          <h2 class="h2" id="process-title" data-reveal>Our process, <em>in four steps.</em></h2>
+        </header>
+
+        <div class="steps" data-steps>
+          <div class="steps__track" aria-hidden="true">
+            <span class="steps__fill"></span>
+            <svg class="steps__star" viewBox="-186 -186 372 372"><use href="#ss-star"/></svg>
+          </div>
+          <ol class="steps__list">
+            <li class="step">
+              <span class="step__no">01</span>
+              <i data-lucide="telescope" class="step__icon"></i>
+              <h3 class="h3">Discover</h3>
+              <p>We understand your brand, audience, ambitions, and current positioning.</p>
+            </li>
+            <li class="step">
+              <span class="step__no">02</span>
+              <i data-lucide="scan-eye" class="step__icon"></i>
+              <h3 class="h3">Analyze</h3>
+              <p>We examine the psychological, visual, and strategic factors shaping your brand perception.</p>
+            </li>
+            <li class="step">
+              <span class="step__no">03</span>
+              <i data-lucide="crosshair" class="step__icon"></i>
+              <h3 class="h3">Define</h3>
+              <p>We identify a clear direction and develop actionable recommendations.</p>
+            </li>
+            <li class="step">
+              <span class="step__no">04</span>
+              <i data-lucide="sparkles" class="step__icon"></i>
+              <h3 class="h3">Transform</h3>
+              <p>We help translate strategy into a stronger, more distinctive brand presence.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07  About ============ -->
+    <section class="plate plate--ink about grain" id="about" aria-labelledby="about-title">
+      <div class="about__glow" aria-hidden="true"></div>
+      <div class="frame frame--section">
+        <div class="about__grid">
+          <h2 class="h2" id="about-title" data-reveal>Where psychology meets <em>star power.</em></h2>
+          <div class="about__copy">
+            <p class="lead">Brand &amp; Psyche is an independent brand psychology and creative strategy studio exploring what makes people, personalities, and brands impossible to ignore.</p>
+            <p>Founded by a psychology graduate, Brand &amp; Psyche combines behavioral insights, strategic thinking, and visual storytelling to help ambitious brands build a distinctive presence.</p>
+          </div>
+        </div>
+
+        <div class="beliefs">
+          <ul aria-label="We believe">
+            <li><span>Attention</span><small>is not the same as</small><em>influence.</em></li>
+            <li><span>Visibility</span><small>is not the same as</small><em>credibility.</em></li>
+            <li><span>Recognition</span><small>is not the same as</small><em>being remembered.</em></li>
+          </ul>
+        </div>
+
+        <p class="about__close">Our work begins where aesthetics meet psychology.</p>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section class="plate plate--ivory contact" id="contact" aria-labelledby="contact-title">
+      <div class="frame frame--section">
+        <div class="contact__grid">
+          <div class="contact__copy">
+            <h2 class="h2" id="contact-title" data-reveal>Tell us what <em>you're building.</em></h2>
+            <p class="lead">For audits, consultations and brand builds, share a few details about your project. We reply by email.</p>
+            <ul class="contact__ways">
+              <li>
+                <i data-lucide="at-sign" class="icon"></i>
+                <div><span class="label">Instagram</span><a class="link" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url" data-bind="instagram.handle">@brandandpsyche</a></div>
+              </li>
+              <li data-show-if="email" hidden>
+                <i data-lucide="mail" class="icon"></i>
+                <div><span class="label">Email</span><a class="link" href="#" data-bind-mailto="email" data-bind="email"></a></div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="form contact__form" id="inquiry-form" novalidate data-form="inquiry">
+            <div class="form__row">
+              <div class="field">
+                <label for="inq-name">Full name</label>
+                <input class="input" id="inq-name" name="name" type="text" autocomplete="name" required>
+                <p class="field__error" id="inq-name-err"><i data-lucide="circle-alert"></i><span>Enter your name.</span></p>
+              </div>
+              <div class="field">
+                <label for="inq-email">Email address</label>
+                <input class="input" id="inq-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+                <p class="field__error" id="inq-email-err"><i data-lucide="circle-alert"></i><span>Enter an email address we can reply to, like name@example.com.</span></p>
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="field">
+                <label for="inq-business">Business name</label>
+                <input class="input" id="inq-business" name="business" type="text" autocomplete="organization" required>
+                <p class="field__error" id="inq-business-err"><i data-lucide="circle-alert"></i><span>Enter your brand or business name.</span></p>
+              </div>
+              <div class="field">
+                <label for="inq-links">Website or social media links <span class="opt">(optional)</span></label>
+                <input class="input" id="inq-links" name="links" type="text" autocomplete="url" placeholder="yourbrand.com, @yourbrand">
+              </div>
+            </div>
+
+            <fieldset class="field">
+              <legend>Services required</legend>
+              <div class="chips">
+                <label class="chip"><input type="checkbox" name="services" value="Brand Psychology Audit" id="inq-svc-1"><span>Brand Psychology Audit</span></label>
+                <label class="chip"><input type="checkbox" name="services" value="Brand Strategy Consultation" id="inq-svc-2"><span>Brand Strategy Consultation</span></label>
+                <label class="chip"><input type="checkbox" name="services" value="Complete Brand Build" id="inq-svc-3"><span>Complete Brand Build</span></label>
+                <label class="chip"><input type="checkbox" name="services" value="Creative Direction &amp; Content" id="inq-svc-4"><span>Creative Direction &amp; Content</span></label>
+                <label class="chip"><input type="checkbox" name="services" value="Not sure yet" id="inq-svc-5"><span>Not sure yet</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend>Estimated budget <span class="opt">(optional)</span></legend>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="budget" value="Under $500" id="inq-bud-1"><span>Under $500</span></label>
+                <label class="chip"><input type="radio" name="budget" value="$500–$1,000" id="inq-bud-2"><span>$500–$1,000</span></label>
+                <label class="chip"><input type="radio" name="budget" value="$1,000–$2,500" id="inq-bud-3"><span>$1,000–$2,500</span></label>
+                <label class="chip"><input type="radio" name="budget" value="$2,500+" id="inq-bud-4"><span>$2,500+</span></label>
+                <label class="chip"><input type="radio" name="budget" value="Not sure yet" id="inq-bud-5"><span>Not sure yet</span></label>
+              </div>
+            </fieldset>
+
+            <div class="form__row">
+              <div class="field">
+                <label for="inq-time">Desired timeframe <span class="opt">(optional)</span></label>
+                <input class="input" id="inq-time" name="timeframe" type="text" placeholder="For example: launching in March">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="inq-goals">Project objectives</label>
+              <textarea class="input" id="inq-goals" name="objectives" rows="3" required></textarea>
+              <p class="field__error" id="inq-goals-err"><i data-lucide="circle-alert"></i><span>Tell us in a sentence or two what you want this project to achieve.</span></p>
+            </div>
+
+            <div class="hp" aria-hidden="true">
+              <label for="inq-site">Leave this field empty</label>
+              <input id="inq-site" name="company_site" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form__foot">
+              <button class="btn" type="submit">Send inquiry <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span></button>
+              <p class="form__note">We use these details only to reply to your inquiry. Read the <a class="link" href="legal.html#privacy" target="_blank" rel="noopener">privacy notice</a>.</p>
+            </div>
+            <div class="form__status" role="status" aria-live="polite" data-form-status></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08  Final call to action ============ -->
+    <section class="plate plate--rust finale grain" id="join" aria-labelledby="finale-title" data-spy-as="contact">
+      <div class="finale__glow" aria-hidden="true"></div>
+      <div class="frame frame--section finale__frame">
+        <div class="finale__grid">
+          <div class="finale__copy">
+            <h2 class="finale__title" id="finale-title" data-reveal>The world is watching. <em>What are you communicating?</em></h2>
+            <p class="lead">Discover how your brand is perceived and what it could become.</p>
+            <div class="finale__actions">
+              <a class="btn btn--lg" href="brand-audit.html">Get Your Brand Audit <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span></a>
+              <a class="btn btn--lg btn--ghost btn--plain" href="#contact">Discuss Your Project</a>
+            </div>
+          </div>
+          <div class="finale__eye" aria-hidden="true">
+            <svg class="eye" viewBox="-440 -226 880 452" data-eye data-gaze-x="150" data-gaze-y="62" data-follow="page" data-blink>
+              <defs><clipPath id="fin-clip"><use href="#ss-lid"/></clipPath></defs>
+              <g data-eye-blink>
+                <use href="#ss-lid" class="eye-lid"/>
+                <g clip-path="url(#fin-clip)"><g data-eye-pupil><g data-eye-star><use href="#ss-star" class="eye-star"/></g></g></g>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <p class="finale__sign">Join the stars <svg class="star finale__star" viewBox="-186 -186 372 372" aria-hidden="true"><use href="#ss-star"/></svg></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="plate plate--ink footer">
+    <div class="frame footer__frame">
+      <div class="footer__top">
+        <div class="footer__about">
+          <a class="brand" href="#top" aria-label="Brand &amp; Psyche, back to top">
+            <svg class="brand__mark eye" viewBox="-440 -226 880 452" aria-hidden="true"><use href="#ss-lid" class="eye-lid"/><use href="#ss-star" class="eye-star"/></svg>
+            <span class="brand__name">Brand <em>&amp;</em> Psyche</span>
+          </a>
+          <p>An independent brand psychology and creative strategy studio. We study what makes stars. Now, let's build your brand.</p>
+        </div>
+        <nav class="footer__col" aria-label="Studio">
+          <h2>Studio</h2>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#journal">The Journal</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__col" aria-label="Start">
+          <h2>Start</h2>
+          <ul>
+            <li><a href="brand-audit.html">Mini Brand Audit</a></li>
+            <li><a href="#contact" data-prefill="Brand Psychology Audit">Brand Psychology Audit</a></li>
+            <li><a href="#contact" data-prefill="Brand Strategy Consultation">Strategy Consultation</a></li>
+            <li><a href="#contact" data-prefill="Complete Brand Build">Complete Brand Build</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__col" aria-label="Follow and legal">
+          <h2>Follow</h2>
+          <ul>
+            <li><a href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url"><i data-lucide="at-sign" class="icon"></i><span data-bind="instagram.handleBare">brandandpsyche</span></a></li>
+            <li><a href="legal.html#privacy">Privacy</a></li>
+            <li><a href="legal.html#terms">Terms</a></li>
+            <li><a href="legal.html#refunds">Refunds</a></li>
+            <li><button type="button" data-replay-intro><i data-lucide="rotate-ccw" class="icon"></i>Replay intro</button></li>
+          </ul>
+        </nav>
+      </div>
+
+      <p class="footer__word" aria-hidden="true"><span>Brand</span><em>&amp;</em><span>Psyche</span></p>
+
+      <div class="footer__base">
+        <p>&copy; <span data-year>2026</span> Brand &amp; Psyche. All rights reserved.</p>
+        <p>Editorial case studies are independent commentary and imply no client relationship or endorsement.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ Floating offer (Mini Brand Audit) ============ -->
+  <aside class="dock" data-dock aria-label="Mini Brand Audit offer">
+    <div class="dock__card">
+      <button class="dock__close" type="button" data-dock-close aria-label="Hide this offer"><i data-lucide="x"></i></button>
+      <p class="dock__label">mini brand audit</p>
+      <p class="dock__text">A first-impression analysis of your Instagram profile or website.</p>
+      <p class="dock__price"><b data-bind="prices.miniAudit">$49</b><span>starting price. PDF report, no call required.</span></p>
+      <a class="btn btn--block" href="brand-audit.html">Get my mini audit <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span></a>
+    </div>
+    <div class="dock__pill">
+      <a href="brand-audit.html">
+        <span class="dock__pill-text">Mini Brand Audit</span>
+        <b data-bind="prices.miniAudit">$49</b>
+        <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span>
+      </a>
+      <button class="dock__x" type="button" data-dock-close aria-label="Hide this offer"><i data-lucide="x"></i></button>
+    </div>
+  </aside>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/icons.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>

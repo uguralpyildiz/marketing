@@ -1,5 +1,5 @@
 /* ============================================================
-   STARSTRUCK LAB — base.css
+   BRAND & PSYCHE — base.css
    Tokens, type, frame and the components every page shares.
 
    1  Tokens          5  Buttons and links     9  Forms
@@ -14,19 +14,24 @@
      the instrument sits right, and the eye is the only living symbol. */
   color-scheme: light;
 
-  --burgundy: #800D35;        /* signature accent */
-  --burgundy-deep: #59081D;   /* the field behind the logo */
-  --ivory: #F5F2ED;
-  --gray: #E7E5E4;
-  --ink: #171417;
-  --white: #FFFFFF;
+  /* Palette taken from the Brand & Psyche feed: warm charcoal, blush paper,
+     cream type, terracotta silk and a deep brick. */
+  --rust: #A04833;            /* signature terracotta accent (4.6:1 on blush, 5.2:1 on cream) */
+  --rust-bright: #C2664D;     /* the lighter silk tone, for glows and highlights */
+  --rust-deep: #6E2E22;       /* deep brick: the field behind the logo */
+  --rose: #D9A595;            /* muted rose, the second tone on charcoal */
+  --blush: #ECDCCD;           /* the light plates */
+  --ivory: #F4EADF;           /* cream: type on dark plates, report paper */
+  --gray: #E2D3C6;
+  --ink: #26221F;             /* warm charcoal */
+  --white: #FAF4EE;           /* warm paper for cards on the light plates */
 
-  --ink-raised: #221D21;      /* raised surface on ink */
-  --stone: #6F676B;           /* secondary text on ivory (4.9:1) */
-  --mist: rgba(245, 242, 237, .68); /* secondary text on ink and burgundy */
+  --ink-raised: #322C28;      /* raised surface on ink */
+  --stone: #6B5A50;           /* secondary text on blush (4.9:1) */
+  --mist: rgba(244, 234, 223, .68); /* secondary text on ink and terracotta */
 
   --sans: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --tone: var(--burgundy);    /* second tone for emphasis; each plate sets its own */
+  --tone: var(--rust);        /* second tone for emphasis; each plate sets its own */
   --exemplar: "Tenor Sans", Optima, Candara, "Gill Sans", sans-serif;  /* the demo brand's own face */
 
   --frame: 1360px;
@@ -78,11 +83,11 @@ h1, h2, h3, h4 { font-weight: inherit; font-size: inherit; }
 cite { font-style: normal; }
 
 :focus-visible {
-  outline: 2px solid var(--focus, var(--burgundy));
+  outline: 2px solid var(--focus, var(--rust));
   outline-offset: 3px;
   border-radius: 2px;
 }
-::selection { background: var(--burgundy); color: var(--ivory); }
+::selection { background: var(--rust); color: var(--ivory); }
 
 .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 .visually-hidden {
@@ -104,24 +109,24 @@ cite { font-style: normal; }
   color: var(--fg);
 }
 .plate--ivory {
-  --bg: var(--ivory); --fg: var(--ink); --fg-2: var(--stone);
-  --rule: rgba(23, 20, 23, .12); --rule-strong: rgba(23, 20, 23, .32);
-  --accent: var(--burgundy); --tone: var(--burgundy); --surface: var(--white);
-  --btn-bg: var(--burgundy); --btn-fg: var(--ivory); --btn-bg-hover: var(--ink);
-  --focus: var(--burgundy);
+  --bg: var(--blush); --fg: var(--ink); --fg-2: var(--stone);
+  --rule: rgba(38, 34, 31, .12); --rule-strong: rgba(38, 34, 31, .3);
+  --accent: var(--rust); --tone: var(--rust); --surface: var(--white);
+  --btn-bg: var(--rust); --btn-fg: var(--ivory); --btn-bg-hover: var(--ink);
+  --focus: var(--rust);
 }
 .plate--ink {
   --bg: var(--ink); --fg: var(--ivory); --fg-2: var(--mist);
-  --rule: rgba(245, 242, 237, .13); --rule-strong: rgba(245, 242, 237, .36);
-  --accent: var(--ivory); --tone: #C9A3AF; --surface: var(--ink-raised);
+  --rule: rgba(244, 234, 223, .13); --rule-strong: rgba(244, 234, 223, .36);
+  --accent: var(--ivory); --tone: var(--rose); --surface: var(--ink-raised);
   --btn-bg: var(--ivory); --btn-fg: var(--ink); --btn-bg-hover: var(--white);
   --focus: var(--ivory);
 }
-.plate--burgundy {
-  --bg: var(--burgundy); --fg: var(--ivory); --fg-2: rgba(245, 242, 237, .78);
-  --rule: rgba(245, 242, 237, .2); --rule-strong: rgba(245, 242, 237, .45);
-  --accent: var(--ivory); --tone: rgba(245, 242, 237, .62); --surface: var(--burgundy-deep);
-  --btn-bg: var(--ivory); --btn-fg: var(--burgundy); --btn-bg-hover: var(--white);
+.plate--rust {
+  --bg: var(--rust); --fg: var(--ivory); --fg-2: rgba(244, 234, 223, .82);
+  --rule: rgba(244, 234, 223, .24); --rule-strong: rgba(244, 234, 223, .5);
+  --accent: var(--ivory); --tone: #F2CBB9; --surface: var(--rust-deep);
+  --btn-bg: var(--ivory); --btn-fg: var(--rust-deep); --btn-bg-hover: var(--white);
   --focus: var(--ivory);
 }
 
@@ -323,10 +328,11 @@ em {
 .brand__mark { width: 42px; height: auto; flex: none; }
 .brand__mark .eye-star { transform-box: fill-box; transform-origin: center; }
 .brand__name {
-  font-size: 1.0625rem; font-weight: 600; line-height: 1; letter-spacing: -.035em;
+  font-size: .8125rem; font-weight: 500; line-height: 1; letter-spacing: .24em;
+  text-transform: uppercase;
   white-space: nowrap;
 }
-.brand__name em { font-weight: 300; color: inherit; }
+.brand__name em { font-weight: 500; color: inherit; }
 @media (hover: hover) {
   .brand:hover .brand__mark .eye-star { animation: star-turn 1s var(--ease-out); }
 }
@@ -359,14 +365,14 @@ html:not(.js) .nav { position: absolute; }   /* without JS the bar simply stays 
 .nav.is-stuck .nav__bar {
   max-width: 1040px;
   padding-left: 22px;
-  background: rgba(23, 20, 23, .74);
-  border-color: rgba(245, 242, 237, .12);
+  background: rgba(38, 34, 31, .76);
+  border-color: rgba(244, 234, 223, .12);
   -webkit-backdrop-filter: blur(18px) saturate(150%);
   backdrop-filter: blur(18px) saturate(150%);
-  box-shadow: 0 20px 44px -22px rgba(23, 20, 23, .6);
+  box-shadow: 0 20px 44px -22px rgba(38, 34, 31, .6);
   color: var(--ivory);
 }
-.top-light .nav:not(.is-stuck) .nav__bar { color: var(--ink); --focus: var(--burgundy); }
+.top-light .nav:not(.is-stuck) .nav__bar { color: var(--ink); --focus: var(--rust); }
 
 .nav__links { display: flex; gap: 2px; }
 .nav__links a {
@@ -393,7 +399,7 @@ html:not(.js) .nav { position: absolute; }   /* without JS the bar simply stays 
 .nav__links a[aria-current="true"]::before { opacity: 1; transform: none; }
 
 .nav .btn { --btn-bg: var(--ivory); --btn-fg: var(--ink); --btn-bg-hover: var(--white); }
-.top-light .nav:not(.is-stuck) .btn { --btn-bg: var(--burgundy); --btn-fg: var(--ivory); --btn-bg-hover: var(--ink); }
+.top-light .nav:not(.is-stuck) .btn { --btn-bg: var(--rust); --btn-fg: var(--ivory); --btn-bg-hover: var(--ink); }
 .nav__cta-short { display: none; }
 
 .nav__toggle {
@@ -419,7 +425,7 @@ html:not(.js) .nav { position: absolute; }   /* without JS the bar simply stays 
   .nav__cta-long { display: none; }
   .nav__cta-short { display: inline; }
   .brand__mark { width: 38px; }
-  .brand__name { font-size: 1rem; }
+  .brand__name { font-size: .75rem; letter-spacing: .18em; }
 }
 @media (max-width: 380px) {
   .nav .brand__name { display: none; }
@@ -439,7 +445,9 @@ html:not(.js) .nav { position: absolute; }   /* without JS the bar simply stays 
 .menu::before {
   content: "";
   position: absolute; inset: 0; z-index: -1;
-  background: radial-gradient(90% 60% at 80% 0%, rgba(128, 13, 53, .5), rgba(128, 13, 53, 0) 70%);
+  background:
+    radial-gradient(90% 60% at 80% 0%, rgba(160, 72, 51, .5), rgba(160, 72, 51, 0) 70%),
+    linear-gradient(150deg, rgba(110, 46, 34, 0) 55%, rgba(176, 150, 122, .12) 72%, rgba(110, 46, 34, 0) 88%);
 }
 .menu-open .menu { visibility: visible; opacity: 1; transition: opacity .35s var(--ease-out); }
 .menu-open { overflow: hidden; }
@@ -590,14 +598,14 @@ textarea.input { min-height: 96px; resize: vertical; line-height: 1.5; }
 
 .footer__word {
   margin: 0 calc(var(--pad) * -1);
-  padding: clamp(20px, 3vw, 44px) var(--pad) 0;
+  padding: clamp(20px, 3vw, 44px) var(--pad) clamp(6px, 1vw, 14px);
   border-top: 1px solid var(--rule);
-  font-size: 18.6cqw;
-  font-weight: 300; line-height: .82; letter-spacing: -.062em;
+  font-size: 16.2cqw;
+  font-weight: 300; line-height: .9; letter-spacing: -.058em;
   white-space: nowrap;
   user-select: none;
 }
-.footer__word em { margin-left: .12em; font-weight: 200; color: var(--fg); }
+.footer__word em { margin-inline: .14em; font-weight: 200; color: var(--rust-bright); }
 .footer__base {
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px;
   margin: 0 calc(var(--pad) * -1);

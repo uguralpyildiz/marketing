@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Brand Audit | Brand &amp; Psyche</title>
+  <meta name="description" content="A personalized first-impression audit of your Instagram profile or website, delivered as a PDF report by email. No video call required.">
+  <meta name="theme-color" content="#26221F">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Brand &amp; Psyche">
+  <meta property="og:title" content="Would you buy from your own brand?">
+  <meta property="og:description" content="Discover what your brand communicates before you say a single word. Personalized brand audit by Brand &amp; Psyche.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <script>
+    /* Font preloads are added by script so the pages also open cleanly from disk (file://). */
+    (function (d) {
+      if (location.protocol === 'file:') return;
+      ['manrope-latin-wght-normal'].forEach(function (name) {
+        var link = d.createElement('link');
+        link.rel = 'preload'; link.as = 'font'; link.type = 'font/woff2'; link.crossOrigin = 'anonymous';
+        link.href = 'assets/fonts/' + name + '.woff2';
+        d.head.appendChild(link);
+      });
+    })(document);
+  </script>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/audit.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body class="page-audit">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <path id="ss-lid" d="M-400.2 0C-312.2-97-189.7-191.4 0-191.4C189.7-191.4 312.2-97 400.2 0C312.2 97 189.7 191.4 0 191.4C-189.7 191.4-312.2 97-400.2 0Z"/>
+      <path id="ss-star" d="M0-168.6C0-44.8 60.8 0 186 0C60.8 0 0 44.8 0 168.6C0 44.8-60.8 0-186 0C-60.8 0 0-44.8 0-168.6Z"/>
+    </defs>
+  </svg>
+
+  <!-- Minimal navigation: straight to Instagram. -->
+  <header class="nav" data-nav>
+    <div class="nav__bar">
+      <a class="brand" href="index.html" aria-label="Brand &amp; Psyche, home">
+        <svg class="brand__mark eye" viewBox="-440 -226 880 452" aria-hidden="true"><use href="#ss-lid" class="eye-lid"/><use href="#ss-star" class="eye-star"/></svg>
+        <span class="brand__name">Brand <em>&amp;</em> Psyche</span>
+      </a>
+      <a class="btn btn--sm" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url">
+        <span>Message on Instagram</span>
+        <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ Hero ============ -->
+    <section class="plate plate--ink ahero grain" aria-labelledby="ahero-title">
+      <div class="ahero__glow" aria-hidden="true"></div>
+      <div class="frame ahero__frame">
+        <div class="ahero__copy">
+          <h1 class="display ahero__title" id="ahero-title" data-enter="2">Would you buy from <em>your own brand?</em></h1>
+          <p class="lead" data-enter="3">Discover what your brand communicates before you say a single word.</p>
+          <div class="ahero__actions" data-enter="4">
+            <a class="btn btn--lg" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url" data-buy-anchor>
+              <span>Request Your Brand Audit on Instagram</span>
+              <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span>
+            </a>
+          </div>
+          <ul class="ahero__facts" data-enter="5">
+            <li><i data-lucide="file-text"></i><span>Personalized PDF report</span></li>
+            <li><i data-lucide="video-off"></i><span>No video call required</span></li>
+            <li><i data-lucide="at-sign"></i><span>Direct request via <span data-bind="instagram.handle">@brandandpsyche</span></span></li>
+          </ul>
+        </div>
+
+        <figure class="ahero__figure" data-enter="6">
+          <div class="stack">
+            <div class="paper paper--back" aria-hidden="true">
+              <div class="paper__in">
+                <p class="paper__head"><span>01</span><span>First impression</span></p>
+                <p class="paper__lede">At first glance, exemplar reads as <em>calm, careful and a little quiet.</em></p>
+                <div class="paper__lines"><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <div class="paper paper--cover">
+              <div class="paper__in">
+                <div class="paper__top">
+                  <svg class="eye" viewBox="-440 -226 880 452" aria-hidden="true"><use href="#ss-lid" class="eye-lid"/><use href="#ss-star" class="eye-star"/></svg>
+                  <span class="paper__tag">Sample report</span>
+                </div>
+                <div class="paper__title">
+                  <p>Mini Brand Audit</p>
+                  <p class="paper__for">exemplar</p>
+                </div>
+                <p class="paper__foot"><span>A first-impression analysis of an Instagram profile</span><span>Brand <em>&amp;</em> Psyche</span></p>
+              </div>
+            </div>
+          </div>
+          <figcaption class="visually-hidden">Preview of a sample audit report prepared for a fictional brand.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ The problem ============ -->
+    <section class="plate plate--ivory agap" aria-labelledby="agap-title">
+      <div class="frame frame--section">
+        <div class="agap__grid">
+          <div class="agap__copy">
+            <h2 class="h2" id="agap-title" data-reveal>Your brand may offer extraordinary value <em>while communicating an entirely different impression.</em></h2>
+            <p class="lead">Your visual identity, positioning, and messaging influence how potential customers perceive your credibility and value.</p>
+          </div>
+          <figure class="venn">
+            <div class="venn__art">
+              <svg viewBox="0 0 600 372" aria-hidden="true">
+                <defs><clipPath id="venn-clip"><circle cx="216" cy="186" r="156"/></clipPath></defs>
+                <circle cx="384" cy="186" r="156" clip-path="url(#venn-clip)" class="venn__lens"/>
+                <circle cx="216" cy="186" r="156" class="venn__a"/>
+                <circle cx="384" cy="186" r="156" class="venn__b"/>
+                <g transform="translate(300 186) scale(.085)" class="venn__star"><use href="#ss-star"/></g>
+              </svg>
+              <span class="venn__label venn__label--a">What you offer</span>
+              <span class="venn__label venn__label--b">What people perceive</span>
+              <span class="venn__label venn__label--c">What gets through</span>
+            </div>
+            <figcaption class="figcap"><b>Figure 1.</b> The audit looks at the overlap: how much of what you offer is visible in what your brand communicates.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ The offer ============ -->
+    <section class="plate plate--ivory offer" aria-labelledby="offer-title">
+      <div class="frame frame--section">
+        <div class="offer__grid">
+          <div class="offer__copy">
+            <h2 class="h2" id="offer-title" data-reveal>A personalized analysis of your brand's <em>current digital presence.</em></h2>
+            <div class="offer__buy">
+              <p class="offer__price"><b data-bind="prices.miniAudit">$49</b><span>One report, written for your brand. No video call required.</span></p>
+              <a class="btn" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url">Request on Instagram <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span></a>
+            </div>
+          </div>
+          <div class="offer__list">
+            <p class="label">Your report includes</p>
+            <ul class="includes">
+              <li><i data-lucide="eye"></i><span>What your brand communicates at first glance.</span></li>
+              <li><i data-lucide="crosshair"></i><span>Your strongest positioning opportunities.</span></li>
+              <li><i data-lucide="scan-search"></i><span>Potential weaknesses in your visual identity.</span></li>
+              <li><i data-lucide="list-checks"></i><span>Three practical recommendations.</span></li>
+              <li><i data-lucide="file-text"></i><span>A personalized PDF report.</span></li>
+            </ul>
+            <p class="offer__when"><i data-lucide="at-sign"></i><span>Message <a class="link" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url" data-bind="instagram.handle">@brandandpsyche</a> on Instagram with your profile or website to begin.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Sample report ============ -->
+    <section class="plate plate--ink sample grain" aria-labelledby="sample-title">
+      <div class="frame frame--section">
+        <header class="sample__head">
+          <h2 class="h2" id="sample-title" data-reveal>See what <em>a report looks like.</em></h2>
+          <div class="sample__nav">
+            <button class="roundbtn" type="button" data-rail-prev aria-label="Previous page"><i data-lucide="arrow-left"></i></button>
+            <button class="roundbtn" type="button" data-rail-next aria-label="Next page"><i data-lucide="arrow-right"></i></button>
+          </div>
+        </header>
+
+        <figure class="sample__fig">
+          <div class="rail" data-rail tabindex="0" role="group" aria-label="Sample report pages">
+
+            <div class="paper paper--cover">
+              <div class="paper__in">
+                <div class="paper__top">
+                  <svg class="eye" viewBox="-440 -226 880 452" aria-hidden="true"><use href="#ss-lid" class="eye-lid"/><use href="#ss-star" class="eye-star"/></svg>
+                  <span class="paper__tag">Sample report</span>
+                </div>
+                <div class="paper__title">
+                  <p>Mini Brand Audit</p>
+                  <p class="paper__for">exemplar</p>
+                </div>
+                <p class="paper__foot"><span>A first-impression analysis of an Instagram profile</span><span>Brand <em>&amp;</em> Psyche</span></p>
+              </div>
+            </div>
+
+            <div class="paper">
+              <div class="paper__in">
+                <p class="paper__head"><span>01</span><span>First impression</span></p>
+                <p class="paper__lede">At first glance, exemplar reads as <em>calm, careful and a little quiet.</em></p>
+                <div class="mock" aria-hidden="true">
+                  <div class="mock__bio"><i></i><div><b></b><b></b><b></b></div></div>
+                  <div class="mock__grid"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  <span class="mock__pin" style="--x:8%;--y:6%">1</span>
+                  <span class="mock__pin" style="--x:60%;--y:44%">2</span>
+                  <span class="mock__pin" style="--x:27%;--y:82%">3</span>
+                </div>
+                <ol class="paper__notes">
+                  <li>The bio lists products before it says who they are for.</li>
+                  <li>The grid holds one palette, which reads as considered.</li>
+                  <li>Text-heavy posts break the calm the photos set up.</li>
+                </ol>
+                <p class="paper__page">Sample page 2</p>
+              </div>
+            </div>
+
+            <div class="paper">
+              <div class="paper__in">
+                <p class="paper__head"><span>02</span><span>Strengths and opportunities</span></p>
+                <div class="paper__cols">
+                  <div>
+                    <p class="paper__sub">Three key strengths</p>
+                    <ul class="paper__list">
+                      <li>One consistent palette across recent posts.</li>
+                      <li>A clear product focus in every image.</li>
+                      <li>Captions with a recognisable tone.</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <p class="paper__sub">Three opportunities</p>
+                    <ul class="paper__list">
+                      <li>The bio describes the range, not the person it serves.</li>
+                      <li>Typography changes from post to post.</li>
+                      <li>Nothing visual links the profile to the website.</li>
+                    </ul>
+                  </div>
+                </div>
+                <p class="paper__page">Sample page 3</p>
+              </div>
+            </div>
+
+            <div class="paper">
+              <div class="paper__in">
+                <p class="paper__head"><span>03</span><span>Recommendations</span></p>
+                <ol class="paper__recs">
+                  <li><b>Lead the bio with who it is for.</b><span>One line that names the reader does more than a list of products.</span></li>
+                  <li><b>Choose one headline typeface and keep it.</b><span>Repetition is what makes a profile recognisable at thumbnail size.</span></li>
+                  <li><b>Repeat one visual cue everywhere.</b><span>The same mark on the profile, the packaging and the site ties them together.</span></li>
+                </ol>
+                <p class="paper__page">Sample page 4</p>
+              </div>
+            </div>
+
+          </div>
+          <figcaption class="figcap"><b>Figure 2.</b> Sample pages from a demonstration report for a fictional brand. Your report is written for your brand.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ How it works ============ -->
+    <section class="plate plate--ivory flow" aria-labelledby="flow-title">
+      <div class="frame frame--section">
+        <header class="flow__head">
+          <h2 class="h2" id="flow-title" data-reveal>From message <em>to inbox.</em></h2>
+        </header>
+        <ol class="flow__list">
+          <li><span class="flow__no">01</span><h3 class="h3">Explore the audit</h3><p>Review what is included and browse the sample report pages above.</p></li>
+          <li><span class="flow__no">02</span><h3 class="h3">Message on Instagram</h3><p>Send a direct message to <a class="link" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url" data-bind="instagram.handle">@brandandpsyche</a> to request your audit.</p></li>
+          <li><span class="flow__no">03</span><h3 class="h3">Share your brand</h3><p>Send your Instagram profile, your website and what you want to achieve.</p></li>
+          <li><span class="flow__no">04</span><h3 class="h3">First-impression review</h3><p>We examine your visuals, positioning and messaging through a psychology lens.</p></li>
+          <li><span class="flow__no">05</span><h3 class="h3">Clear recommendations</h3><p>We outline your three strongest assets and three clear opportunities.</p></li>
+          <li><span class="flow__no">06</span><h3 class="h3">Your audit arrives by email</h3><p>A personalized PDF report, written specifically for your brand.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="plate plate--ivory faq" aria-labelledby="faq-title">
+      <div class="frame frame--section">
+        <div class="faq__grid">
+          <h2 class="h2" id="faq-title" data-reveal>Before you <em>reach out.</em></h2>
+          <div class="faq__list" data-accordion="multi">
+
+            <div class="faq__item is-open">
+              <h3><button type="button" aria-expanded="true" aria-controls="faq-1" id="faq-1-btn"><span>Who is the brand audit for?</span><span class="faq__toggle" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+              <div class="faq__body" id="faq-1" role="region" aria-labelledby="faq-1-btn"><div class="faq__inner">
+                <p>Entrepreneurs, creators, personal brands and small businesses who want an outside, psychology-informed read on how their Instagram profile or website comes across to someone seeing it for the first time.</p>
+              </div></div>
+            </div>
+
+            <div class="faq__item">
+              <h3><button type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-btn"><span>What exactly will I receive?</span><span class="faq__toggle" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+              <div class="faq__body" id="faq-2" role="region" aria-labelledby="faq-2-btn"><div class="faq__inner">
+                <p>A personalized PDF report covering what your brand communicates at first glance, your strongest positioning opportunities, potential weaknesses in your visual identity and three practical recommendations.</p>
+              </div></div>
+            </div>
+
+            <div class="faq__item">
+              <h3><button type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-btn"><span>Do I need to attend a video call?</span><span class="faq__toggle" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+              <div class="faq__body" id="faq-3" role="region" aria-labelledby="faq-3-btn"><div class="faq__inner">
+                <p>No. You reach out to us on Instagram with your brand details and the completed PDF report is delivered to you by email.</p>
+              </div></div>
+            </div>
+
+            <div class="faq__item">
+              <h3><button type="button" aria-expanded="false" aria-controls="faq-4" id="faq-4-btn"><span>How do I request my audit?</span><span class="faq__toggle" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+              <div class="faq__body" id="faq-4" role="region" aria-labelledby="faq-4-btn"><div class="faq__inner">
+                <p>Send a direct message to <a class="link" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url" data-bind="instagram.handle">@brandandpsyche</a> on Instagram. We will reply with the next steps and delivery timing.</p>
+              </div></div>
+            </div>
+
+            <div class="faq__item">
+              <h3><button type="button" aria-expanded="false" aria-controls="faq-5" id="faq-5-btn"><span>Can I upgrade to a full brand strategy service?</span><span class="faq__toggle" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+              <div class="faq__body" id="faq-5" role="region" aria-labelledby="faq-5-btn"><div class="faq__inner">
+                <p>Yes. The audit is a starting point for the Brand Psychology Audit, a Brand Strategy Consultation or a Complete Brand Build. See <a class="link" href="index.html#services">all services</a>, or reply to your report email to talk about next steps.</p>
+              </div></div>
+            </div>
+
+            <div class="faq__item">
+              <h3><button type="button" aria-expanded="false" aria-controls="faq-6" id="faq-6-btn"><span>What should I include in my Instagram message?</span><span class="faq__toggle" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+              <div class="faq__body" id="faq-6" role="region" aria-labelledby="faq-6-btn"><div class="faq__inner">
+                <p>Share your Instagram handle or website link, along with a brief note on who you want to reach and what feels unclear right now.</p>
+              </div></div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Final call ============ -->
+    <section class="plate plate--rust afinale grain" aria-labelledby="afinale-title">
+      <div class="afinale__glow" aria-hidden="true"></div>
+      <div class="frame frame--section afinale__frame">
+        <div class="afinale__eye" aria-hidden="true">
+          <svg class="eye" viewBox="-440 -226 880 452" data-eye data-gaze-x="150" data-gaze-y="62" data-blink>
+            <defs><clipPath id="afin-clip"><use href="#ss-lid"/></clipPath></defs>
+            <g data-eye-blink>
+              <use href="#ss-lid" class="eye-lid"/>
+              <g clip-path="url(#afin-clip)"><g data-eye-pupil><g data-eye-star><use href="#ss-star" class="eye-star"/></g></g></g>
+            </g>
+          </svg>
+        </div>
+        <h2 class="afinale__title" id="afinale-title" data-reveal>Your brand deserves <em>more than attention.</em></h2>
+        <div class="afinale__actions" data-final-cta>
+          <a class="btn btn--lg" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url">
+            <span>Message Us on Instagram</span>
+            <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="plate plate--ink minifoot">
+    <div class="frame minifoot__frame">
+      <a class="brand" href="index.html" aria-label="Brand &amp; Psyche, home">
+        <svg class="brand__mark eye" viewBox="-440 -226 880 452" aria-hidden="true"><use href="#ss-lid" class="eye-lid"/><use href="#ss-star" class="eye-star"/></svg>
+        <span class="brand__name">Brand <em>&amp;</em> Psyche</span>
+      </a>
+      <nav class="minifoot__links" aria-label="Footer">
+        <a href="index.html">Studio</a>
+        <a href="legal.html#privacy">Privacy</a>
+        <a href="legal.html#terms">Terms</a>
+        <a href="legal.html#refunds">Refunds</a>
+        <a href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url" data-bind="instagram.handle">@brandandpsyche</a>
+      </nav>
+      <p class="minifoot__legal">&copy; <span data-year>2026</span> Brand &amp; Psyche. The sample report shown on this page was prepared for a fictional brand.</p>
+    </div>
+  </footer>
+
+  <!-- Phone: the Instagram shortcut stays within reach once the first button has scrolled away. -->
+  <div class="buybar" data-buybar>
+    <div class="buybar__text"><b>Mini Brand Audit</b></div>
+    <a class="btn btn--sm" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url">Instagram <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span></a>
+  </div>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/icons.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/audit.js" defer></script>
+</body>
+</html>

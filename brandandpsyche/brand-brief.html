@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your brand details | Brand &amp; Psyche</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ECDCCD">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <script>
+    /* Font preloads are added by script so the pages also open cleanly from disk (file://). */
+    (function (d) {
+      if (location.protocol === 'file:') return;
+      ['manrope-latin-wght-normal'].forEach(function (name) {
+        var link = d.createElement('link');
+        link.rel = 'preload'; link.as = 'font'; link.type = 'font/woff2'; link.crossOrigin = 'anonymous';
+        link.href = 'assets/fonts/' + name + '.woff2';
+        d.head.appendChild(link);
+      });
+    })(document);
+  </script>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/audit.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<!-- This is the page your payment provider sends customers to after checkout. -->
+<body class="page-brief top-light">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <path id="ss-lid" d="M-400.2 0C-312.2-97-189.7-191.4 0-191.4C189.7-191.4 312.2-97 400.2 0C312.2 97 189.7 191.4 0 191.4C-189.7 191.4-312.2 97-400.2 0Z"/>
+      <path id="ss-star" d="M0-168.6C0-44.8 60.8 0 186 0C60.8 0 0 44.8 0 168.6C0 44.8-60.8 0-186 0C-60.8 0 0-44.8 0-168.6Z"/>
+    </defs>
+  </svg>
+
+  <header class="nav" data-nav>
+    <div class="nav__bar">
+      <a class="brand" href="index.html" aria-label="Brand &amp; Psyche, home">
+        <svg class="brand__mark eye" viewBox="-440 -226 880 452" aria-hidden="true"><use href="#ss-lid" class="eye-lid"/><use href="#ss-star" class="eye-star"/></svg>
+        <span class="brand__name">Brand <em>&amp;</em> Psyche</span>
+      </a>
+      <a class="nav__back" href="brand-audit.html"><i data-lucide="arrow-left"></i><span>Back to the audit</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="plate plate--ivory brief" aria-labelledby="brief-title">
+      <div class="frame frame--section brief__frame">
+
+        <ol class="progress" aria-label="Order progress">
+          <li class="is-done"><span class="progress__dot"></span><span class="progress__label">Audit selected</span></li>
+          <li class="is-done"><span class="progress__dot"></span><span class="progress__label">Payment</span></li>
+          <li class="is-now" aria-current="step" data-step="brief"><span class="progress__dot"></span><span class="progress__label">Your brand</span></li>
+          <li data-step="done"><span class="progress__dot"></span><span class="progress__label">Confirmation</span></li>
+        </ol>
+
+        <p class="notice brief__mode" data-hide-if="audit.checkoutUrl"><i data-lucide="circle-alert"></i><span><b>Preview mode.</b> Checkout is not connected yet, so this page opens straight from the audit page. Once a payment link is set in <code>js/config.js</code>, customers arrive here after paying.</span></p>
+
+        <div class="brief__grid" data-brief-stage>
+          <div class="brief__copy">
+            <h1 class="h2" id="brief-title">Tell us about <em>your brand.</em></h1>
+            <p class="lead">Your audit is written from these details. The more specific you are, the more specific your report will be.</p>
+
+            <aside class="order" aria-label="Your order">
+              <p class="label">Your order</p>
+              <p class="order__name"><span>Mini Brand Audit</span><b data-bind="prices.miniAudit">$49</b></p>
+              <ul class="order__facts">
+                <li><i data-lucide="file-text"></i><span>Personalized PDF report</span></li>
+                <li><i data-lucide="video-off"></i><span>No video call required</span></li>
+                <li><i data-lucide="clock"></i><span>By email within <span class="todo" data-bind="audit.deliveryTimeframe">[delivery time]</span></span></li>
+              </ul>
+            </aside>
+          </div>
+
+          <form class="form brief__form" id="brief-form" novalidate data-form="brief" data-quiet>
+            <div class="form__row">
+              <div class="field">
+                <label for="br-name">Full name</label>
+                <input class="input" id="br-name" name="name" type="text" autocomplete="name" required>
+                <p class="field__error" id="br-name-err"><i data-lucide="circle-alert"></i><span>Enter your name.</span></p>
+              </div>
+              <div class="field">
+                <label for="br-email">Email address</label>
+                <input class="input" id="br-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="br-email-hint">
+                <p class="field__hint" id="br-email-hint">Your report is sent here.</p>
+                <p class="field__error" id="br-email-err"><i data-lucide="circle-alert"></i><span>Enter the email address your report should go to, like name@example.com.</span></p>
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="field">
+                <label for="br-brand">Brand or business name</label>
+                <input class="input" id="br-brand" name="brand" type="text" autocomplete="organization" required>
+                <p class="field__error" id="br-brand-err"><i data-lucide="circle-alert"></i><span>Enter the name of the brand to audit.</span></p>
+              </div>
+              <div class="field">
+                <label for="br-industry">Industry</label>
+                <input class="input" id="br-industry" name="industry" type="text" placeholder="For example: skincare, coaching, music" required>
+                <p class="field__error" id="br-industry-err"><i data-lucide="circle-alert"></i><span>Tell us what field your brand works in.</span></p>
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="field">
+                <label for="br-instagram">Instagram profile URL</label>
+                <input class="input" id="br-instagram" name="instagram" type="text" inputmode="url" autocapitalize="none" placeholder="instagram.com/yourbrand" data-handle-or-url required>
+                <p class="field__error" id="br-instagram-err"><i data-lucide="circle-alert"></i><span>Enter your Instagram link or handle, like instagram.com/yourbrand.</span></p>
+              </div>
+              <div class="field">
+                <label for="br-website">Website URL <span class="opt">(if applicable)</span></label>
+                <input class="input" id="br-website" name="website" type="text" inputmode="url" autocapitalize="none" autocomplete="url" placeholder="yourbrand.com">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="br-audience">Target audience</label>
+              <textarea class="input" id="br-audience" name="audience" rows="2" placeholder="Who do you most want to reach?" required></textarea>
+              <p class="field__error" id="br-audience-err"><i data-lucide="circle-alert"></i><span>Describe who your brand is for, in a sentence.</span></p>
+            </div>
+
+            <div class="field">
+              <label for="br-goals">Current brand goals</label>
+              <textarea class="input" id="br-goals" name="goals" rows="2" placeholder="What should your brand achieve in the next few months?" required></textarea>
+              <p class="field__error" id="br-goals-err"><i data-lucide="circle-alert"></i><span>Tell us what you want your brand to achieve.</span></p>
+            </div>
+
+            <div class="field">
+              <label for="br-challenge">Biggest branding challenge</label>
+              <textarea class="input" id="br-challenge" name="challenge" rows="2" placeholder="What feels off, unclear or stuck right now?" required></textarea>
+              <p class="field__error" id="br-challenge-err"><i data-lucide="circle-alert"></i><span>Describe the main thing you want the audit to look at.</span></p>
+            </div>
+
+            <div class="hp" aria-hidden="true">
+              <label for="br-site">Leave this field empty</label>
+              <input id="br-site" name="company_site" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="field">
+              <label class="check">
+                <input id="br-consent" name="consent" type="checkbox" value="yes" required>
+                <span>I agree that Brand &amp; Psyche may use these details to prepare and deliver my audit. We ask only for what the audit needs. Read the <a href="legal.html#privacy" target="_blank" rel="noopener">privacy notice</a>.</span>
+              </label>
+              <p class="field__error" id="br-consent-err"><i data-lucide="circle-alert"></i><span>Tick the box so we may use your details to prepare the audit.</span></p>
+            </div>
+
+            <div class="form__foot">
+              <button class="btn btn--lg" type="submit">Send my brand details <span class="btn__ico"><i data-lucide="arrow-up-right"></i></span></button>
+            </div>
+            <div class="form__status" role="status" aria-live="polite" data-form-status></div>
+          </form>
+        </div>
+
+        <!-- Shown once the details have been sent. -->
+        <div class="confirm" data-confirm hidden tabindex="-1">
+          <svg class="confirm__eye eye" viewBox="-440 -226 880 452" aria-hidden="true"><use href="#ss-lid" class="eye-lid"/><use href="#ss-star" class="eye-star"/></svg>
+          <p class="confirm__tag" data-confirm-preview hidden>Preview only. Nothing was sent.</p>
+          <h2 class="h2">We have your <em>brand details.</em></h2>
+          <p class="lead">Your personalized audit will arrive at <b data-confirm-email>your email address</b> within <span class="todo" data-bind="audit.deliveryTimeframe">[delivery time]</span>.</p>
+          <ul class="confirm__next">
+            <li><i data-lucide="mail-check"></i><span>A confirmation with your order and delivery time goes to the same address.</span></li>
+            <li><i data-lucide="file-text"></i><span>Your report arrives as a PDF. No call is needed.</span></li>
+            <li><i data-lucide="at-sign"></i><span>Questions in the meantime? Message <a class="link" href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url" data-bind="instagram.handle">@brandandpsyche</a>.</span></li>
+          </ul>
+          <a class="btn btn--ghost btn--plain" href="index.html">Back to the studio</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="plate plate--ink minifoot">
+    <div class="frame minifoot__frame">
+      <a class="brand" href="index.html" aria-label="Brand &amp; Psyche, home">
+        <svg class="brand__mark eye" viewBox="-440 -226 880 452" aria-hidden="true"><use href="#ss-lid" class="eye-lid"/><use href="#ss-star" class="eye-star"/></svg>
+        <span class="brand__name">Brand <em>&amp;</em> Psyche</span>
+      </a>
+      <nav class="minifoot__links" aria-label="Footer">
+        <a href="index.html">Studio</a>
+        <a href="legal.html#privacy">Privacy</a>
+        <a href="legal.html#terms">Terms</a>
+        <a href="legal.html#refunds">Refunds</a>
+        <a href="https://www.instagram.com/brandandpsyche/" target="_blank" rel="noopener" data-bind-href="instagram.url" data-bind="instagram.handle">@brandandpsyche</a>
+      </nav>
+      <p class="minifoot__legal">&copy; <span data-year>2026</span> Brand &amp; Psyche. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/icons.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/audit.js" defer></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 /* ============================================================
-   STARSTRUCK LAB — audit.js
-   brand-audit.html: checkout links, sample-report rail, phone buy bar.
+   BRAND & PSYCHE — audit.js
+   brand-audit.html: sample-report rail, phone action bar.
    brand-brief.html: the confirmation that follows the brand details.
    ============================================================ */
 (function () {
@@ -10,15 +10,6 @@
   if (!SS) return;
   var d = document;
   var qs = SS.qs, qsa = SS.qsa;
-
-  /* ---------- Checkout ----------
-     With a payment link in js/config.js every "get the audit" button goes
-     to checkout. Without one (preview mode) they open the brand brief. */
-  function checkout() {
-    var url = SS.cfg('audit.checkoutUrl');
-    if (!url) return;
-    qsa('[data-checkout]').forEach(function (a) { a.setAttribute('href', url); });
-  }
 
   /* ---------- Sample report rail ---------- */
   function rail() {
@@ -103,7 +94,6 @@
     });
   }
 
-  checkout();
   rail();
   buybar();
   brief();
